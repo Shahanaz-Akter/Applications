@@ -1,0 +1,1428 @@
+<!doctype html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8">
+		<title>Foodie - UberEats Clone | Food Delivery App | Multiple Restaurant Food Delivery Flutter App </title>
+		<meta name="description" content="Author: Siddhi Infosoft, Support: info@siddhiinfosoft.com">
+		<meta name="author" content="Siddhi Infosoft">
+		<meta name="copyright" content="Siddhi Infosoft">
+		<meta name="generator" content="Documenter v2.0 http://rxa.li/documenter">
+		<META NAME="robots" CONTENT="noindex,nofollow">
+		<link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700" rel="stylesheet">
+		<link rel="stylesheet" href="assets/css/documenter_style.css" media="all">
+		<link rel="stylesheet" href="assets/js/google-code-prettify/prettify.css" media="screen">
+		<script src="assets/js/google-code-prettify/prettify.js"></script>
+		<script src="assets/js/jquery.js"></script>
+		<script src="assets/js/jquery.scrollTo.js"></script>
+		<script src="assets/js/jquery.easing.js"></script>
+		<script>document.createElement('section'); var duration = '500', easing = 'swing';</script>
+		<script src="assets/js/script.js"></script>
+		<style>
+			html {
+				background-color: #FFFFFF;
+				color: #12223B;
+				font-family: 'Poppins', sans-serif;
+			}
+			::-moz-selection {
+				background: #000;
+				color: #fff;
+			}
+			::selection {
+				background: #000;
+				color: #fff;
+			}
+			#documenter_sidebar #documenter_logo {
+				background-image: url(assets/images/logo.png);
+				background-size: auto 100%;
+			}
+			a {
+				color: #e11f19;
+			}
+			.btn {
+				border-radius: 3px;
+			}
+			hr {
+				border-top: 1px solid #e2e2e2;
+				border-bottom: 1px solid #fff;
+			}
+			#documenter_sidebar,
+			#documenter_sidebar ul a {
+				background-color: #000000;
+				color: #fff;
+			}
+			#documenter_sidebar ul a {
+				-webkit-text-shadow: 1px 1px 0px #000000;
+				-moz-text-shadow: 1px 1px 0px #444;
+				text-shadow: 1px 1px 0px #6B5344;
+			}
+			#documenter_sidebar ul {
+				border-top: 1px solid #30251F;
+			}
+			#documenter_sidebar ul a {
+				border-top: 1px solid #ffffff20;
+				color: #F7F7F7;
+			}
+			#documenter_sidebar ul a:hover {
+				background: #F85A40;
+				color: #fff;
+				border-top: 1px solid #ffffff20;
+			}
+			#documenter_sidebar ul a.current {
+				background: #F85A40;
+				color: #fff;
+				border-top: 1px solid #ffffff20;
+			}
+			#documenter_copyright {
+				display: block !important;
+				visibility: visible !important;
+			}
+			
+		</style>
+	</head>
+	<body class="documenter-project-folder">
+		<div id="documenter_sidebar">
+			<a href="#documenter_cover" id="documenter_logo"></a>
+			<ul id="documenter_nav">
+				<li><a class="current" href="#documenter_cover" title="Home">Home</a></li>
+				<li><a href="#introduction" title="Introduction">Introduction</a></li>
+				<li class="submenu-items"><a href="#app_documentation" title="App Documentation">App Documentation</a>
+                  <ol class="submenu">
+                  	<li><a href="#setting_up_flutter" title="Setting up Flutter">Setting up Flutter</a></li>
+                    <li><a href="#flutter_android_setup" title="Flutter Android Setup">Flutter Android Setup</a></li>
+					<li><a href="#flutter_ios_setup" title="Flutter IOS setup">Flutter IOS setup</a></li>
+                    <li><a href="#flutter_firebase_setup" title="Flutter Firebase setup">Flutter Firebase setup</a></li>
+					<li><a href="#payment_method_configuration" title="Payment Methods Configuration">Payment Methods Configuration</a></li>
+					<li><a href="#faqs" title="FAQ">FAQ</a></li>
+                  </ol>                   
+				</li>
+				<li class="submenu-items"><a href="#web_documentation" title="Web Documentation">Web Documentation</a>
+                  <ol class="submenu">
+                  	<li><a href="#server_requirement" title="Server Requirement">Server Requirement</a></li>
+                  	<li><a href="#setup_firebase_project" title="Setup Firebase Project">Setup Firebase Project</a></li>
+                  	<li><a href="#admin_panel_setup" title="Admin Panel Setup">Admin Panel Setup</a></li>
+					<li><a href="#admin_panel_menus_overview" title="Admin Panel Menus Overview">Admin Panel Menus Overview</a></li>
+					<li><a href="#firestore_database_collection" title="Firestore Database Collection Import / Export">Firestore Database Collection Import / Export</a></li>
+                    <li><a href="#deploye_firebase_cloud_function" title="Deploy Firebase Cloud Functions">Deploy Firebase Cloud Functions</a></li>
+                    <li><a href="#firestore_database_indexing" title="Firestore Database Indexing">Firestore Database Indexing</a></li>
+                    <li><a href="#restaurant_panel_setup" title="Restaurant Panel Setup">Restaurant Panel Setup</a></li>
+                    <li><a href="#website_panel" title="Website Panel">Website Panel</a></li>
+                  </ol>                  
+                </li>
+                  
+				
+				
+				
+			</ul>
+			<div id="documenter_copyright">© Foodie. All Rights Reserved.</div>
+		</div>
+		<div id="documenter_content">
+			<section id="documenter_cover">
+				<h1>Foodie | UberEats Clone | Food Delivery App | Multiple Restaurant Food Delivery Flutter App  </h1>
+				<hr>
+				<ul>
+					<li><b>Author:</b> Siddhi Infosoft</li>
+					<li><b>Author Site:</b> <a href="https://www.siddhiinfosoft.com/" title="Siddhi Infosoft">https://www.siddhiinfosoft.com/</a></li>
+					<li><b>Support Email:</b> <a href="mailto:info@siddhiinfosoft.com">info@siddhiinfosoft.com</a></li>
+				</ul>
+			</section>
+			<section id="introduction">
+				<div class="page-header">
+					<h2>Introduction</h2>
+					<hr class="notop">
+				</div>
+				<p>
+					Foodie is a revolutionary food delivery app designed to bring a variety of delicious cuisines from multiple restaurants straight to your doorstep. Built with Laravel & Flutter. Foodie offers a seamless and intuitive user experience, making it easier than ever to discover, order, and enjoy your favorite meals from local eateries.
+				</p>
+				<h3>Introduction</h3>
+<p>Foodie is a revolutionary food delivery app designed to bring a variety of delicious cuisines from multiple restaurants straight to your doorstep. Built with Laravel &amp; Flutter. Foodie offers a seamless and intuitive user experience, making it easier than ever to discover, order, and enjoy your favorite meals from local eateries.</p>
+<h4>Key Features:</h4>
+<p><strong>1. Wide Selection of Restaurants</strong>: Explore a vast array of restaurants, from local favorites to popular chains, all available at your fingertips.</p>
+<p><strong>2. User-Friendly Interface</strong>: Enjoy a sleek and intuitive design that makes browsing menus, placing orders, and tracking deliveries effortless.</p>
+<p><strong>3. Real-Time Order Tracking</strong>: Stay updated with real-time tracking of your order from preparation to delivery, ensuring you know exactly when your food will arrive.</p>
+<p><strong>4. Customizable Orders</strong>: Personalize your meals with special instructions and dietary preferences to suit your taste and dietary needs.</p>
+<p><strong>5. Secure Payment Options</strong>: Choose from multiple secure payment methods, including credit/debit cards, digital wallets, and cash on delivery.</p>
+<p><strong>6. Exclusive Deals and Discounts</strong>: Take advantage of exclusive offers, promotions, and discounts available only through the Foodie app.</p>
+<p><strong>7. Easy Reordering</strong>: Quickly reorder your favorite meals with just a few taps, thanks to a user-friendly reorder feature.</p>
+<p><strong>8. Ratings and Reviews</strong>: Make informed decisions with access to detailed ratings and reviews from other Foodie users.</p>
+<p><strong>9. 24/7 Customer Support</strong>: Receive dedicated support anytime you need assistance, ensuring a smooth and satisfying food delivery experience.</p>
+<p><strong>10. Multi-Platform Accessibility</strong>: Enjoy Foodie on both Android and iOS devices, with a consistent and optimized performance across platforms.</p>
+<h4>Why Choose Foodie?</h4>
+<p>Foodie stands out as a top-tier food delivery app by combining an extensive restaurant selection with a user-centric design, reliable delivery service, and secure payment options. Whether you’re craving a gourmet meal, a quick bite, or something in between, Foodie makes it easy to satisfy your hunger with convenience and style.</p>
+			</section>  
+
+			<section id="app_documentation">
+				<section id="setting_up_flutter">
+				<div class="page-header">
+					<h2>Setting up Flutter</h2>
+					<hr class="notop">
+				</div>
+				<h3>2. Setup Setting up Flutter involves several steps.</h3>
+<h4>2.1. System Requirements:</h4>
+<p>Ensure your system meets the minimum requirements for Flutter development. Flutter supports development on Windows, macOS, and Linux. Make sure your system has the necessary hardware and software requirements as specified by Flutter documentation.</p>
+<h4>2.2. Install Flutter SDK:</h4>
+<p>Download the Flutter SDK from the <a href="https://docs.flutter.dev/get-started/install" target="_blank" rel="noopener">official Flutter website</a>.</p>
+<p>Extract the downloaded file to a location on your system. For example, on macOS or Linux, you can extract it to <code>/usr/local</code> and on Windows to <code>C:\</code>.</p>
+<p>Add the Flutter bin directory to your system PATH to run Flutter commands from the command line. This step is important for executing Flutter commands globally in your system.</p>
+<h4>2.3. Install Development Tools:</h4>
+<p>For Android: Install Android Studio and configure the Flutter plugin. Android Studio provides the Android SDK, which Flutter uses to develop for Android. Ensure you have the Android SDK and the necessary tools installed through Android Studio.</p>
+<p>For iOS: You need a macOS system with Xcode installed to develop and deploy Flutter apps for iOS.</p>
+<h4>2.4. Set up Android Emulator or iOS Simulator:</h4>
+<p>For Android development, set up an Android Virtual Device (AVD) using Android Studio’s AVD Manager.</p>
+<p>For iOS development, use the iOS Simulator provided by Xcode.</p>
+<p>Run <code>flutter doctor</code>:</p>
+<p>Open a terminal and run <code>flutter doctor</code>. This command checks your system for any dependencies needed for Flutter development.</p>
+<p>It will provide feedback on any missing or outdated components and instructions on how to resolve them.</p>
+<h4>2.5. Install Flutter and Dart plugins for your preferred IDE:</h4>
+<p>If you’re using VS Code, install the Flutter and Dart plugins to enhance your development experience.</p>
+<p>Android Studio also has built-in support for Flutter, but make sure to install the Flutter plugin if it’s not already installed.</p>
+<h4>2.6. Create your first Flutter project:</h4>
+<p>Use the <code>flutter create</code> command to create a new Flutter project.</p>
+<p>Navigate to the project directory and explore the file structure. You’ll find the main Dart file <code>(main.dart)</code> in the <code>lib</code> directory, where you’ll write your Flutter code.</p>
+<h4>2.7. Run your Flutter app:</h4>
+<p>Connect a device or start an emulator/simulator.</p>
+<p>Navigate to your Flutter project directory in the terminal and run <code>flutter run</code>.</p>
+<p>This will compile your Flutter app and launch it on the connected device or<br>
+emulator.</p>
+<h4>2.8. Start Developing:</h4>
+<p>Once your app is running, you can start developing your Flutter UI and logic. Flutter’s hot reload feature allows you to see your changes instantly without restarting the app.</p>
+<h4>2.9. Learn and Explore:</h4>
+<p>Flutter has an extensive set of widgets and libraries. Explore the official Flutter documentation and community resources to learn more about Flutter development.</p>
+			   </section> 
+    
+               <section id="flutter_android_setup">
+				  <div class="page-header">
+					<h2>3.	Flutter Android Setup</h2>
+					<hr class="notop">
+				</div>
+				<h4>3.1.	Changing the package name:</h4>
+				<p>Navigate to the <code>android</code> directory within your Flutter project.</p>
+				<p>Open the <code>AndroidManifest.xml</code> file located in the <code>app/src/main directory.</code></p>
+                <p><strong>File Location: "project/android/app/src/main/AndroidManifest.xml"</strong></p>
+				<p>Find the <code>package</code> attribute in the <code>manifest</code> tag and change its value to your desired package name.</p>
+                   <div class="image">
+						<img src="assets/images/app-image1.png">
+					</div>
+					<h4>3.2.	Update Android source code references:</h4>
+					<p>Open the <code>MainActivity.java</code> file located in <code>android/app/src/main/java/com/your_old_package_name.</code></p>
+					<p>Replace occurrences of the old package name with the new package name.</p>
+					<div class="image">
+						<img src="assets/images/app-image2.png">
+					</div>
+                    <h4>3.3.	Change the launcher icon :</h4>
+					<h4>3.3.1.	Prepare Your New Icons:</h4>
+					<p>First, prepare the new launcher icon images in the required sizes. Android and iOS have different size requirements. You typically need icons in various sizes to support different screen densities.</p>
+					<p>For Android, you need to replace the existing launcher icon files with your new ones. The launcher icons for Android are stored in the mipmap folders inside the <code>android/app/src/main/res directory.</code></p>
+                     <p>Replace the existing icon files <code>(ic_launcher.png)</code> in the <code>mipmap</code> folders with your new icon files. Make sure to maintain the same file names and sizes.</p>
+                    <p>You may need to replace icons in various drawable folders for different screen densities <code>(e.g., mipmap-hdpi, mipmap-mdpi, mipmap-xhdpi, mipmap-xxhdpi, mipmap-xxxhdpi).</code></p>
+                    <h4>3.4.	Change the app name </h4>
+					<p>3.4.1.	For Open the <code>android/app/src/main/AndroidManifest.xml file.</code></p>
+                    <p>3.4.2.	Locate the <code>application</code> tag.</p>
+					<p>3.4.3.	Change the value of the <code>android:label</code> attribute to your desired app name.</p>
+                    <div class="image">
+						<img src="assets/images/app-image3.png">
+					</div>
+					<h4>3.5.	Change the Google Maps API key :</h4>
+					<p>3.5.1.	Navigate to your Flutter project's android/app/src/main/AndroidManifest.xml file.</p>
+					<p>3.5.2.	Inside the <application> element, locate the <meta-data> tag with the name com.google.android.geo.API_KEY.</p>
+					<p>3.5.3.	Replace the android:value attribute with your new Google Maps API key.</p>
+					<pre>meta-data <span class="light">android:name="com.google.android.geo.API_KEY"</span></pre>
+					<pre>android: <span class="light">value="YOUR_API_KEY_HERE"/></span></pre>
+					<div class="image">
+						<img src="assets/images/app-image4.png">
+					</div>
+					<h4>3.6.	Create .jks for application live.</h4>
+					<h4>3.6.1.	Open Terminal / Command Prompt</h4>
+					<pre>keytool -genkey -v -keystore ~/my-release-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias my-key-alias</pre>
+                    <p><strong>3.6.2.	Explanation</strong></p>
+					<p>3.6.2.1.	-keystore: The path where the .jks file will be created <code>(~/my-release-key.jks for Unix/macOS, C:\Users\YourName\my-release-key.jks for Windows).</code></p>
+					<p>3.6.2.2.	-keyalg RSA: Algorithm used.</p>
+					<p>3.6.2.3.	-keysize 2048: Key length.</p>
+					<p>validity 10000: Validity in days (~27 years).</p>
+					<p>3.6.2.5.	-alias my-key-alias: Name of the key within the keystore.</p>
+					<h4>3.6.3.	Enter Required Info</h4>
+					<p>3.6.3.1.	Keystore password</p>
+					<p>3.6.3.2.	Key password</p>
+					<p>3.6.3.3.	Your name, organization, city, state, and country code</p>
+					<h4>Configure key.properties in Flutter Project</h4>
+					<p>3.6.4.1.	Create a file: <code> android/key.properties</code></p>
+					    <pre>storePassword=your-store-password<br>
+						keyPassword=your-key-password<br>
+						keyAlias=my-key-alias<br>
+						storeFile=/Users/yourusername/my-release-key.jks</pre>
+					<div class="image">
+						<img src="assets/images/app-image5.png">
+					</div>
+					<h4>3.7.	To generate SHA-1 and SHA-256 keys : </h4>
+					<div class="warning-box info-box">
+						<p>(This important for Phone Auth, Google Sign-In )</p>
+					</div>
+					<h4><strong>3.7.1.	Using Keytool:</strong></h4>
+					<p>3.7.1.1.	Navigate to your JDK's bin directory in the command line.</p>
+					<p>3.7.1.2.	Execute the following command to generate the SHA-1 key:</p>
+					<pre>keytool -list -v -keystore path-to-your-keystore-file -alias your-alias-name</pre>
+					<p>3.7.1.3.	Replace <code>path-to-your-keystore-file</code> with the path to your keystore file (usually debug.keystore for debug builds and a custom keystore for release builds) and your-alias-name with the alias name used to generate the keystore.</p>
+                    <p>3.7.1.4.	Similarly, execute the following command to generate the SHA-256 key:</p>
+					<pre>keytool -list -v -keystore path-to-your-keystore-file -alias your-alias-name -storetype PKCS12 -keyalg RSA</pre>
+                    <h4>3.7.2.	Using Gradle (Android Studio):</h4>
+					<p>3.7.2.1.	Open your Flutter project in Android Studio.</p>
+					<p>3.7.2.2.	In the Android view, navigate to <code>app -> Gradle Scripts -> build.gradle (Module: app).</code></p>
+					<p>3.7.2.3.	Add the following lines to the <code>android</code> block</p>
+					<pre>android {
+									signingConfigs {
+										debug {
+											storeFile file('path-to-debug.keystore')
+											storePassword 'password'
+											keyAlias 'key-alias'
+											keyPassword 'password'
+										}
+									}
+								}
+								</pre>
+				<p>3.7.2.4.	Replace <code>path-to-debug.keystore, password,</code> and <code>key-alias</code> with your keystore file path, password, and key alias respectively.</p>
+                <p>3.7.2.5.	Sync your project to apply changes.</p>
+				<p>3.7.2.6.	Run the following Gradle task in the terminal to get the SHA-1 and SHA-256 keys</p>
+				<pre>./gradlew signingReport</pre>
+				<h4>3.7.3.	Adding Keys to Firebase Console:</h4>
+				<p>3.7.3.1.	Go to the Firebase Console.</p>
+				<p>3.7.3.2.	Select your project.</p>
+				<h4>3.7.3.3.	For Android:</h4>
+				<p>Click on the Android icon to add an Android app.
+Follow the setup instructions, including adding the <code>google-services.json</code> file to your Flutter project's <code>android/app </code> directory.
+During setup, you'll be asked for your SHA-1 key. Paste the SHA-1 key you generated earlier.
+</p>            
+                    <p>After setup is complete, you'll have the option to download the <code>google-services.json</code> file again. Replace the existing file in your project if needed.</p>
+                      <h4>3.7.3.4.	For IOS:</h4>
+					  <p>Click on the iOS icon to add an iOS app.
+Follow the setup instructions, including downloading the <code>GoogleService-Info.plist</code> file.
+</p>
+<p>There's no need to add SHA-1 or SHA-256 keys for iOS.
+Add the downloaded <code>GoogleService-Info.plist</code> file to your Flutter project's <code>ios/Runner</code> directory.
+</p>
+                    <div class="image">
+						<img src="assets/images/app-image6.png">
+					</div>
+
+			   </section>
+
+
+               <section id="flutter_ios_setup">
+				  <div class="page-header">
+					<h2>4.	Flutter IOS setup</h2>
+					<hr class="notop">
+				</div>
+				<h4>4.1.	 Change the iOS bundle identifier:</h4>
+				<p>Navigate to the <code>ios</code> directory within your Flutter project.</p>
+				<p>Open the <code>Runner.xcodeproj</code> project file using Xcode.</p>
+				<p>In Xcode, select the <code>Runner</code> project from the project navigator.</p>
+				<p>Go to the <code>Runner</code> target's settings.</p>
+				<p>Under the <code>General</code> tab, find the <code>Bundle Identifier</code> field and change it to your desired bundle identifier.</p>
+                  <div class="image">
+						<img src="assets/images/app-image7.png">
+					</div>
+					<h4>4.2.	To change the launcher icon </h4>
+					<p>4.2.1.	For iOS, you need to replace the existing icon files with your new ones. The icons for iOS are stored in the <code>Assets.xcassets</code> directory in the <code>ios/Runner</code> directory.</p>
+					<p>4.2.2.	Open your Flutter project in Xcode by navigating to the <code>ios</code> directory and opening the <code>.xcworkspace</code> file with Xcode.</p>
+					<p>4.2.3.	In Xcode, navigate to <code>Runner > Assets.xcassets.</code></p>
+					<p>4.2.4.	Replace the existing AppIcon with your new icon files. You'll typically find different sizes labelled for various devices (e.g., iPhone, iPad).</p>
+					<h4>4.3.	Change Application Name in IOS.</h4>
+					<p>4.3.1.	Open the <code>ios/Runner/Info.plist </code> file.</p>
+					<p>4.3.2.	Locate the <code><key>CFBundleDisplayName</key></code> entry.</p>
+					<p>4.3.3.	Change the value associated with <code>string</code> to your desired app name.</p>
+					<div class="image">
+						<img src="assets/images/app-image8.png">
+					</div>
+					<pre><key>CFBundleDisplayName</key> <string>My New App</string></pre>
+					<h4>4.4.	To change the Google Maps API key.</h4>
+					<p>4.4.1.	Open your Flutter project in a text editor or IDE.</p>
+					<p>4.4.2.	Navigate to the ios/Runner directory within your Flutter project.</p>
+					<p>4.4.3.	Locate the AppDelegate.swift file.</p>
+					<p>4.4.4.	In the didFinishLaunchingWithOptions method, set the Google Maps API key.</p>
+					<div class="image">
+						<img src="assets/images/app-image9.png">
+					</div>
+					<div class="image">
+						<img src="assets/images/app-image10.png">
+					</div>
+					<p>Replace "YOUR_NEW_API_KEY_HERE" with your actual Google Maps API key.</p>
+					<p>After updating the API key in the AppDelegate.swift file, rebuild your Flutter app for iOS to apply the changes.</p>
+					<p>By following these steps, your Flutter app will use the new Google Maps API key specifically for iOS. Make sure you've also updated the API key in the Android configuration as described earlier if you want to apply changes to both platforms.</p>
+
+			   </section>
+
+
+			   <section id="flutter_firebase_setup">
+				   <div class="page-header">
+					<h2>5.	Flutter Firebase Setup</h2>
+					<hr class="notop">
+				</div>
+                <h4>5.1. Setting up Firebase for a Flutter project using the Firebase CLI involves several steps. Below is a detailed guide on how to do it:</h4>
+                <p><strong>5.1.1. Install Firebase CLI:</strong></p>
+				<p>First, you need to install the Firebase CLI if you haven't already. You can install it via npm (Node Package Manager) by running the following command in your terminal or command prompt:</p>
+				<pre>npm install -g firebase-tools</pre>
+				<p><strong>5.1.2. Login to Firebase:</strong></p>
+				<p>After installing the Firebase CLI, log in to your Firebase account by running the following command:</p>
+				<pre><span class="light">firebase login</span></pre>
+				<p>This will open a browser window prompting you to log in to your Google account associated with Firebase.</p>
+				<p><strong>5.1.3.	Create a Firebase Project:</strong></p>
+				<p>If you haven't already created a Firebase project, you can create one using the Firebase CLI by running:</p>
+				<pre>firebase projects:create</pre>
+				<p>Follow the prompts to create a new project.</p>
+				<p><strong>5.1.4.	Initialize Firebase in Your Flutter Project:</strong></p>
+				<p>Navigate to your Flutter project directory in the terminal.</p>
+				<p>Initialize Firebase in your project by running:</p>
+				<pre><span class="light">firebase init</span></pre>
+				<p>This command will prompt you to select the Firebase features you want to set up. Choose the Firebase services you intend to use, such as Authentication, Firestore, etc.</p>
+				<p><strong>5.1.5.	Configure Firebase:</strong></p>
+				<p>During the initialization process <code>(firebase init)</code>, you'll be asked to select the Firebase project you created or configured earlier. Choose the appropriate project from the list.</p>
+                <p><strong>5.1.6.	Install Required Dependencies:</strong></p>
+				<p>After selecting the Firebase features, Firebase CLI will generate the necessary configuration files for your project.</p>
+                <p>Next, you need to install the required Firebase packages in your Flutter project. You can do this by adding the dependencies to your <code>pubspec.yaml</code> file:</p>
+                 <pre>dependencies:
+					firebase_core: latest_version
+					firebase_auth: latest_version  # (if you need Firebase Authentication)
+					cloud_firestore: latest_version  # (if you need Cloud Firestore)
+					# Add other Firebase plugins as needed
+				</pre>
+				<p>Replace <code>latest_version</code> with the actual version numbers of the Firebase plugins you want to use. You can find the latest versions on pub.dev.</p>
+				<p><strong>5.1.7.	Initialize Firebase in Your Flutter App:</strong></p>
+                <div class="image">
+					<img src="assets/images/app-image11.png">
+				</div>
+				<p><strong>5.1.8.	Using Firebase Services:</strong></p>
+				<p>Now you can use Firebase services in your Flutter app. Import the necessary Firebase packages and follow the respective documentation for each service you want to use (e.g., Firebase Authentication, Cloud Firestore).</p>
+				<p><strong>5.1.9.	Testing:</strong></p>
+				<p>Run your Flutter app on a device or emulator to verify that Firebase services are correctly integrated and working.</p>
+				<h4>5.2.	Configuring and setting up FlutterFire in your Flutter project involves several steps. Here's a detailed guide on how to do it:</h4>
+				<p><strong>5.2.1.	Create a Firebase Project:</strong></p>
+				<p>Go to the Firebase Console: <a href="https://console.firebase.google.com/">https://console.firebase.google.com</a></p>
+				<p>Click on "Add Project" and follow the instructions to create a new project.</p>
+				<p>Once your project is created, you'll be redirected to the project dashboard.</p>
+				<p><strong>5.2.2.	Add an App to Your Firebase Project:</strong></p>
+				<p>In the Firebase console, select your project.</p>
+				<p>Click on the "Add app" button (usually represented by an Android or iOS icon).</p>
+				<p>Follow the setup instructions to register your app with Firebase.</p>
+				<p>Download the <code>google-services.json</code> file for Android or <code>GoogleService-Info.plist</code> file for iOS. These files contain your Firebase project configuration details.</p>
+                <div class="image">
+					<img src="assets/images/app-image12.png">
+				</div>
+				<p><strong>5.2.3.	Flutter Project Setup:</strong></p>
+				<p>Open your Flutter project in your preferred editor.
+Navigate to the <code>android/app</code> directory for Android or <code>ios/Runner</code> directory for iOS, and paste the <code>google-services.json</code> (for Android) or <code>GoogleService-Info.plist</code> (for iOS) file that you downloaded earlier.</p>
+                <div class="image">
+					<img src="assets/images/app-image13.png">
+				</div>
+				<div class="image">
+					<img src="assets/images/app-image14.png">
+				</div>
+				<p><strong>5.2.4.	Add Firebase SDK to Your Flutter Project:</strong></p>
+				<p>Open your Flutter project's <code>pubspec.yaml</code> file.</p>
+				<p>Add the following dependencies:</p>
+				<div class="image">
+					<img src="assets/images/app-image15.png">
+				</div>
+				<p>	Replace latest_version with the <code>latest version</code> numbers of the Firebase plugins you want to use. You can find the latest versions on pub.dev.</p>
+				<p><strong>5.2.5.	Using Firebase Services:</strong></p>
+				<p>You can now use Firebase services in your Flutter app. Import the necessary Firebase packages and follow the respective documentation for each service you want to use (e.g., Firebase Authentication, Cloud Firestore).</p>
+				<p><strong>5.2.6.	Testing:</strong></p>
+				<p>Run your Flutter app on a device or emulator to verify that Firebase services are correctly integrated and working.</p>
+
+			   </section>
+
+			   <section id="payment_method_configuration">
+				  <div class="page-header">
+					<h2>6.	Payment Methods Configuration</h2>
+					<hr class="notop">
+				</div>
+				<h4>Path:</h4>
+				<h4>Administration Settings > Payment Methods</h4>
+				<p><strong>1. Stripe</strong></p>
+				<ul>
+					<li><strong>Enable Stripe: </strong> Checkbox to activate the Stripe payment gateway.</li>
+					<li><strong>Stripe Key: </strong> Field for entering the public API key provided by Stripe.</li>
+					<li><strong>Stripe Secret: </strong> Field for entering the secret API key for secure server communication.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > Stripe.</p>
+				<p>2.	Check Enable Stripe.</p>
+				<p>3.	Enter the Stripe Key and Stripe Secret.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>2. COD (Cash on Delivery)</strong></p>
+				<ul>
+					<li><strong>Enable COD: </strong> Checkbox to activate the COD payment method.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > COD.</p>
+				<p>2.	Check Enable COD.</p>
+				<p>3.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>4. Razorpay</strong></p>
+				<ul>
+					<li><strong>Enable Razorpay: </strong> Checkbox to activate the Razorpay payment gateway.</li>
+					<li><strong>Razorpay Key: </strong> Field for entering the Razorpay API key.</li>
+					<li><strong>Razorpay Secret: </strong> Field for entering the Razorpay secret key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > Razorpay.</p>
+				<p>2.	Check Enable Razorpay.</p>
+				<p>3.	Enter the Razorpay Key and Razorpay Secret.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>5. PayPal</strong></p>
+				<ul>
+					<li><strong>Enable PayPal: </strong> Checkbox to activate the PayPal payment gateway.</li>
+					<li><strong>Client ID:  </strong> Enter the PayPal Client ID.</li>
+					<li><strong>Client Secret:  </strong> Enter the PayPal Secret Key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > PayPal.</p>
+				<p>2.	Check Enable PayPal.</p>
+				<p>3.	Enter the Client ID and Client Secret.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>6. Wallet</strong></p>
+				<ul>
+					<li><strong>Enable Wallet: </strong> Checkbox to activate the internal wallet system.</li>
+					<li>No additional configurations required beyond enabling the wallet feature.</li>
+				</ul>
+				<hr class="notop">
+
+				<p><strong>7. PayFast</strong></p>
+				<ul>
+					<li><strong>Enable PayFast: </strong> Checkbox to activate the PayFast gateway.</li>
+					<li><strong>Merchant ID: </strong> Enter the PayFast Merchant ID.</li>
+					<li><strong>Merchant Key: </strong> Enter the PayFast Merchant Key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > PayFast.</p>
+				<p>2.	Check Enable PayFast.</p>
+				<p>3.	Enter the Merchant ID and Merchant Key.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>8. PayStack</strong></p>
+				<ul>
+					<li><strong>Enable PayStack: </strong> Checkbox to activate the PayStack gateway.</li>
+					<li><strong>PayStack Key:  </strong> Enter the PayStack API Key.</li>
+					<li><strong>PayStack Secret:  </strong> Enter the PayStack Secret Key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > PayStack.</p>
+				<p>2.	Check Enable PayStack.</p>
+				<p>3.	Enter the PayStack Key and PayStack Secret.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>9. FlutterWave</strong></p>
+				<ul>
+					<li><strong>Enable FlutterWave: </strong> Checkbox to activate the FlutterWave payment gateway.</li>
+					<li><strong>Public Key: </strong> Enter the FlutterWave Public Key.</li>
+					<li><strong>Secret Key: </strong> Enter the FlutterWave Secret Key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > FlutterWave.</p>
+				<p>2.	Check Enable FlutterWave.</p>
+				<p>3.	Enter the Public Key and Secret Key.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>10. MercadoPago</strong></p>
+				<ul>
+					<li><strong>Enable MercadoPago: </strong> Checkbox to activate the MercadoPago payment gateway.</li>
+					<li><strong>Public Key: </strong> Enter the MercadoPago Public Key.</li>
+					<li><strong>Access Token: </strong> Enter the MercadoPago Access Token.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > MercadoPago.</p>
+				<p>2.	Check Enable MercadoPago.</p>
+				<p>3.	Enter the Public Key and Access Token.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>11. Xendit</strong></p>
+				<ul>
+					<li><strong>Enable Xendit: </strong> Checkbox to activate the Xendit payment gateway.</li>
+					<li><strong>API Key: </strong> Enter the Xendit API Key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > Xendit.</p>
+				<p>2.	Check Enable Xendit.</p>
+				<p>3.	Enter the API Key.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>12. OrangePay</strong></p>
+				<ul>
+					<li><strong>Enable OrangePay: </strong> Checkbox to activate the OrangePay payment gateway.</li>
+					<li><strong>API Key: </strong> Enter the OrangePay API Key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > OrangePay.</p>
+				<p>2.	Check Enable OrangePay.</p>
+				<p>3.	Enter the API Key.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+
+				<p><strong>13. MidTrans</strong></p>
+				<ul>
+					<li><strong>Enable MidTrans: </strong> Checkbox to activate the MidTrans payment gateway.</li>
+					<li><strong>Merchant ID:  </strong> Enter the MidTrans Merchant ID.</li>
+					<li><strong>API Key: </strong> Enter the MidTrans API Key.</li>
+				</ul>
+				<p><strong>Steps to Configure:</strong></p>
+				<p>1.	Go to Administration Settings > Payment Methods > MidTrans.</p>
+				<p>2.	Check Enable MidTrans.</p>
+				<p>3.	Enter the Merchant ID and API Key.</p>
+				<p>4.	Click Save.</p>
+				<hr class="notop">
+    
+			   </section>
+      
+			   <section id="faqs">
+				 <div class="page-header">
+					<h2>7.	FAQ:</h2>
+					<hr class="notop">
+				</div>
+                <h4>7.1.	What should I do if I get the error message "Missing project_info object" in my Flutter project?</h4>
+				 <div class="image">
+					<img src="assets/images/app-image16.png">
+				</div>
+				<p>The error message you're encountering, "Missing project_info object," typically arises in Flutter projects when there's a misconfiguration or missing information related to Firebase services. Here's how you can troubleshoot and potentially resolve this issue</p>
+				<h4>Solution : </h4>
+				<p><strong>7.1.1.</strong>	Check <code>google-services.json:</code> If you're using Firebase services in your Flutter app, ensure that you have the <code>google-services.json</code> file placed in the correct location within your Android project. This file contains important configuration information for Firebase services. It should be located in the android/app directory of your Flutter project.</p>
+                <p><strong>7.1.2.</strong>	Verify Firebase Setup: Double-check that you've completed all the necessary steps to set up Firebase for your Flutter project. This includes adding your app to the Firebase project using the Firebase Console, downloading and adding the <code>google-services.json</code> file to your Android project, and configuring Firebase services in your Flutter app's code (if applicable).</p>
+				<p><strong>7.1.3.</strong>	Update Google Services Plugin: Ensure that you're using the latest version of the Google Services Gradle plugin in your Android project. You can check the latest version on the Google Services Gradle Plugin page and update the version number in your <code>android/build.gradle</code> file accordingly.</p>
+				<p><strong>7.1.4.</strong>	Check Flutter and Firebase Versions Compatibility: Make sure that you're using compatible versions of Flutter and Firebase. Sometimes, using outdated versions of either can lead to compatibility issues. Refer to the Firebase Flutter documentation and ensure compatibility with your Flutter version.</p>
+				<p><strong>7.1.5.</strong>	Sync Gradle Files: After making any changes to your Android project configuration, such as updating the <code>google-services.json</code> file or modifying the Gradle build files, make sure to sync your Gradle files in Android Studio. This can be done by clicking on the "Sync Project with Gradle Files" button.</p>
+				<p><strong>7.1.6.</strong>	Rebuild the Project: After ensuring all configurations are correct, try rebuilding your Flutter project. You can do this by running <code>flutter clean</code> followed by <code>flutter pub get</code> and then rebuilding the project (<code>flutter run</code> or <code>flutter build</code>).</p>
+				<p><strong>7.1.7.</strong>	Check for Error Logs: Look for more detailed error messages or stack traces in the console output or build logs. These can provide additional clues about the underlying issue causing the "Missing project_info object" error.</p>
+
+			   </section>		
+
+			</section>       
+
+			<section id="web_documentation">
+				 <div class="page-header">
+					<h2>Web Documentation</h2>
+					<hr class="notop">
+				  </div>
+				  <h2>1. Introduction</h2>
+<p>Foodie is a revolutionary food delivery app designed to bring a variety of delicious cuisines from multiple restaurants straight to your doorstep. Built with Laravel & Flutter. Foodie offers a seamless and intuitive user experience, making it easier than ever to discover, order, and enjoy your favorite meals from local eateries.</p>
+<h4>Key Features:</h4>
+<p>1. <strong>Wide Selection of Restaurants:</strong> Explore a vast array of restaurants, from local favorites to popular chains, all available at your fingertips.</p>
+<p>2. <strong>User-Friendly Interface:</strong> </strong>Enjoy a sleek and intuitive design that makes browsing menus, placing orders, and tracking deliveries effortless.</p>
+<p>3. <strong>Real-Time Order Tracking:</strong> Stay updated with real-time tracking of your order from preparation to delivery, ensuring you know exactly when your food will arrive.</p>
+<p>4. <strong>Customizable Orders:</strong> Personalize your meals with special instructions and dietary preferences to suit your taste and dietary needs.</p>
+<p>5. <strong>Secure Payment Options:</strong> Choose from multiple secure payment methods, including credit/debit cards, digital wallets, and cash on delivery.</p>
+<p>6. <strong>Exclusive Deals and Discounts:</strong> Take advantage of exclusive offers, promotions, and discounts available only through the Foodie app.</p>
+<p>7. <strong>Easy Reordering:</strong> Quickly reorder your favorite meals with just a few taps, thanks to a user-friendly reorder feature.</p>
+<p>8. <strong>Ratings and Reviews:</strong> Make informed decisions with access to detailed ratings<br>
+and reviews from other Foodie users.</p>
+<p>9. <strong>24/7 Customer Support:</strong> Receive dedicated support anytime you need assistance, ensuring a smooth and satisfying food delivery experience.</p>
+<p>10. <strong>Multi-Platform Accessibility:</strong> Enjoy Foodie on both Android and iOS devices, with a consistent and optimized performance across platforms.</p>
+<h4>Why Choose Foodie?</h4>
+<p>Foodie stands out as a top-tier food delivery app by combining an extensive restaurant selection with a user-centric design, reliable delivery service, and secure payment options. Whether you're craving a gourmet meal, a quick bite, or something in between, Foodie makes it easy to satisfy your hunger with convenience and style.</p>
+               
+               <section id="server_requirement">
+				 <div class="page-header">
+					<h2>2. Server Requirement</h2>
+					<hr class="notop">
+				  </div>
+				  <p>To run <strong>Foodie</strong> smoothly, your server must meet the following minimum requirements:</p>
+					<p><strong> 2.1. Prerequisites</strong>
+						<ul>
+							<li><strong>Web Server: </strong> Apache or NGINX</li>
+							<li><strong>PHP</strong> Version <strong>8.0 or above</strong></li>
+							<li><strong>Database</strong> MySQL 5.7+ </li>
+							<li><strong>Composer</strong> For managing PHP dependencies</li>
+							<li><strong>Domain</strong> Specify your domain name (e.g., example.com) for the application to function properly.</li>
+							<li><strong>SSL Certificate</strong> Required for secure connections (HTTPS)</li>
+							<li><strong>FTP</strong> Used for transferring files between local and server environments.</li>
+							<li><strong>Cron Job</strong> Required for running Laravel scheduled tasks automatically</li>
+						</ul>
+
+						<p><strong> 2.2. APIs & External Services</strong>
+					<ul>
+						<li><strong>Google Maps API Key for Accurate Search Result</strong><br> Required for map display, geolocation, and business search Enable Places, Maps JavaScript, and Geocoding APIs</li>
+						<li><strong>Google Firebase Account with Upgraded (Blaze) Plan</strong></li>
+					</ul>
+
+				</section>
+
+				<section id="setup_firebase_project">
+				 <div class="page-header">
+					<h2>Setup Firebase Project</h2>
+					<hr class="notop">
+				  </div>
+				  <h3>3. Setup Firebase Project</h3>
+<p><strong>3.1 :</strong> Go to firebase console through this link: <a href="https://firebase.google.com" target="_blank" rel="noopener">https://firebase.google.com</a></p>
+<p><strong>3.2 </strong>: Click on “Go to console” in the top right corner.</p>
+<p><img src="assets/images/3_2_click_on_img1.png"></p>
+<p><strong>3.3 </strong>: Click on “Add project”, it will redirect you to the new project creation page Enter your project name and click on “Continue” again click on “Continue” after that select “Default Account fo firebase” and then click on “Create Project”</p>
+<p><img src="assets/images/3_3_click_on.png"></p>
+<p><strong>3.4 </strong>: After successfully creating a new project, you will be directed to the overview page. From there, simply navigate to the icons link to proceed further.</p>
+<p><img src="assets/images/3_4_after_successfuilly_img1.png"></p>
+<p>Upon redirection, you’ll land on the ‘Add Firebase to your web app’ page. Here, input your app’s nickname and proceed by clicking ‘Register app’. Afterward, scroll down to find detailed information as outlined below.</p>
+<p><img src="assets/images/3_4_after_successfuilly_img2.png"></p>
+<p>All of these details will be incorporated into both the app and admin panel documentation for comprehensive reference and seamless integration.</p>
+<p><strong>3.5 </strong>: Next, navigate to ‘Firestore Database’ in the left sidebar. Select your project name from the drop-down menu, and then proceed by clicking on ‘Create database’.</p>
+<p><img src="assets/images/3_5_next.png"></p>
+<p><strong>3.6 </strong>: Choose your preferred option and click on the ‘Next’ button. Subsequently, proceed by clicking on “Enable”</p>
+<p><strong>3.7 </strong>: Following that, locate “Realtime Database” in the left sidebar. Select your project name from the drop-down menu, and proceed by clicking on “Create Database”</p>
+<p><img src="assets/images/3_7_following.png"></p>
+<p><strong>3.8 </strong>: Choose your preferred option and proceed by clicking the “Next” button, then click on “Enable” to activate the selected feature.</p>
+<p><strong>3.9 </strong>: Firstore Database Rules Update.</p>
+<p><img src="assets/images/3_9_firestore.png"></p>
+<h4>Step 10: Upgrade your firebase plan.</h4>
+<p><img src="assets/images/step10_upgrade.png"></p>
+
+					<h4>See Video:</h4>
+					<div class="video-box">
+					  <a href="https://www.youtube.com/watch?v=wwPvmg-KXoo" target="_blank">	
+					 	<img src="assets/images/video-1.png">
+					 	<span class="video-icon">
+					 		<img src="assets/images/video-icon.png">
+					 	</span>
+					  </a>
+					</div>				
+				</section>
+
+				<section id="admin_panel_setup">
+				 <div class="page-header">
+					<h2>4. Admin Panel Setup (Laravel)</h2>
+					<hr class="notop">
+				  </div>
+				  <p>Ensure that your server meets the requirements outlined in the documentation's Server Requirement section. Upon downloading the code, upload the admin zip file to your server and extract it. The admin panel can be installed on either a domain or a subdomain.</p>
+				 <h3>4.1 Connect to FTP and Setup</h3>
+<p><strong>Follow these instructions to connect to your server using FTP and complete the application setup:</strong></p>
+<p><strong>4.1.1 Connect to the server using FTP: </strong> Use an FTP client like FileZilla to connect to your server. Enter the server's IP address, username, and password. Use port 21 for FTP or port 22 for SFTP. </p>
+<p><strong>4.1.2. Transfer the ZIP file:</strong> Upload your admin panel’s ZIP file to the server’s local path (e.g., /var/www/html).</p>
+<p><strong>4.1.3. Unzip the file:</strong> Navigate to the file's location on the server and run the following command to extract the ZIP file: "sudo unzip your-application.zip" or you can do it from cpanel directly.</p>
+<p><strong> 4.1.4. Update the .env file with your configuration: </strong>Modify the database and application settings which are mentioned in the .env file. Below is an example configuration:</p>
+     <div class="image">
+		<img src="assets/images/image017.png">
+	 </div>
+	 <p><strong>4.1.5. </strong> Run the following command from the root directory of your admin panel terminal to install Firebase dependency modules required for scheduler functions.</p>
+		<div class="image">
+		<img src="assets/images/image018.png">
+	 </div>
+	 <div class="image">
+		<img src="assets/images/image019.png">
+	 </div>
+	 <p>To get the Node path from the terminal, you typically want to determine the location of Node.js or a specific file related to Node. Here are common ways to do this from the terminal:</p>
+	 <p>To find out where Node.js is installed on your system, you can use the which command (on Linux/macOS):</p>
+    <pre><code>which node</code></pre>
+	<p>This will return the full path to the Node.js binary. For example:</p>
+	<div class="text-green">
+		<p><strong>/usr/local/bin/node</strong></p>
+	</div>
+	<p>See this example: In our case, the Node.js path is something like the one below.</p>
+	<div class="image">
+		<img src="assets/images/image021.png">
+	 </div>
+
+	 <p><strong>Copy this path and update it in your NODE_PATH variable.</strong></p>
+	 <h3>4.2. CRON Job Setup</h3>
+	 <p>A cron job is a scheduled task in Unix-based operating systems that runs scripts or commands at specified intervals. Here's how to set up a cron job on a server:</p>
+       <p><strong>Steps to Set Up a Cron Job:</strong></p>
+	   <p><strong>4.2.1</strong> Log in to cPanel or in your web server</p>
+	   <p><strong>4.2.2</strong> Navigate to the "Cron Jobs" Section</p>
+	   <p><strong>4.2.3</strong> Add a New Cron Job</p>
+	   <p>In the command field, enter the command or the path to the script you want to run. </p>
+	   <p>For example:  Run a script every minutes:</p>
+	   <div class="image">
+		<img src="assets/images/image1.png">
+	 </div>
+	 <p>For example:  Run a script every day at midnight:</p>
+	 <div class="image">
+		<img src="assets/images/image2.png">
+	 </div>
+	 <p><strong>4.2.4: </strong> Save the Cron Job</p>
+	 <p><strong>Please Note: </strong> Ensure the script you’re running has the correct permissions and is executable. You need to specify the correct PHP path (/usr/local/bin/php is common but may vary depending on your server setup) and please use your admin panel path in the CRON JOB command.</p>
+      <h3>4.3 Map Configuration</h3>
+	  <p>Please choose your preferred map by navigating to the Admin Panel > General Settings > Map Tracking Options.</p>
+      <div class="image">
+		<img src="assets/images/image023.png">
+	 </div>
+	 <p><strong>Note: Recommended Google Map for accurate location and mapping results.</strong></p>
+	 <h3>4.4 Notifications Settings</h3>
+	 <p>To work firebase push notification feature functions correctly, please upload your Firebase credentials file in the Admin Panel by navigating to General Settings > Notifications Settings.</p>
+      <div class="image">
+		<img src="assets/images/image025.png">
+	 </div>
+	 <p>Navigate to your Firebase Project Settings > Cloud Messaging. Under Firebase Cloud Messaging API, you will find the Sender ID.</p>
+   <p>Go to Firebase Project Settings > Service accounts, scroll down and click on the 'Generate new private key' button. A JSON file will be downloaded.</p>
+     <p><strong>Steps to Configure:</strong></p>
+	 <p>To enable <strong>real-time push notifications</strong> for customers and drivers, you need to connect your application with <strong>Firebase Cloud Messaging (FCM).</strong></p>
+    <p><strong>1.	Generate Firebase Credentials File</strong></p>
+      <ul>
+		<li>Go to the Firebase Console.</li>
+		<li>Select your project.</li>
+		<li>Navigate to <strong>Project Settings > Service Accounts.</strong></li>
+		<li>Click <strong>Generate New Private Key</strong> → this downloads a JSON file (e.g., firebase-adminsdk-xxxxx.json).</li>
+		<li>Keep this file safe, as it contains your Firebase API keys and credentials.</li>
+	  </ul>
+
+	  <p><strong>2.	Upload Firebase Credentials in Admin Panel</strong></p>
+	  <ul>
+		<li>Log in to your <strong>Foodie Admin Panel.</strong></li>
+		<li>Go to <strong>General Settings > Notifications Settings.</strong></li>
+		<li>Upload the JSON file you downloaded from Firebase.</li>
+	  </ul>
+	  <p><strong>3.	Save & Apply Settings</strong></p>
+	  <ul>
+		<li>Once uploaded, click  <strong>Save/Update Settings.</strong></li>
+		<li>The system will now connect to Firebase for sending push notifications.</li>
+	  </ul>
+	  <p><strong>4.	Verify Push Notifications</strong></p>
+	  <ul>
+		<li>Test by creating a new booking from the user app.</li>
+		<li>The assigned driver should instantly receive a <strong>push notification.</strong></li>
+		<li>Customers will also get updates (ride accepted, driver arriving, ride started, ride completed).</li>
+	  </ul>
+
+	  <h3>4.5 AI Settings</h3>
+	  <p>Please set up your AI settings by navigating to Settings > AI Settings menu</p>
+      <div class="image">
+		<img src="assets/images/image027.png">
+	 </div>
+	 <p>This AI feature enables automatic generation of product information by analyzing the product image along with the provided title and description. It extracts meaningful details and creates structured product data such as enhanced descriptions, specifications, variations and other relevant attributes to help streamline product listing and improve accuracy.</p>
+
+	 <div class="image">
+		<img src="assets/images/image029.png">
+	 </div>
+	 <p>Please add your API Secure Key used in the application for AI features by navigating to Settings > Global Settings menu</p>
+     <div class="image">
+		<img src="assets/images/image031.png">
+	 </div>
+	 <h3>4.6 Accessing the Admin Panel</h3>
+	 <p>Default Admin User Credentials </p>
+	 <p><strong>URL:</strong> Your desired URL where the admin panel is set up.</p>
+	 <p><strong>Email:</strong>  admin@foodie.com</p>
+	 <p><strong>Password:</strong> 12345678</p>
+
+				</section>
+
+				<section id="admin_panel_menus_overview">
+				 <div class="page-header">
+					<h2>5. Admin Panel Menus Overview</h2>
+					<hr class="notop">
+				  </div>
+				  <h3>5.1. Dashboard</h3>
+				  <p>Provides an at-a-glance overview of the business. Displays analytics such as total customers, registered drivers, completed rides, latest rides, top drivers, and overall earnings overview. Helps admins quickly monitor performance.</p>
+                   <div class="image">
+						<img src="assets/images/dashboard_admin.png">
+					</div>
+					<h3>5.2. Point of Sale</h3>
+					<p><strong>Point of Sale</strong></p>
+				  <p>Manage in-person or counter sales using the Point of Sale system. This feature allows staff to quickly create orders, add products or services, apply taxes, and process payments in real time. It’s ideal for handling walk-in customers, improving checkout efficiency, and keeping all transactions synchronized with platform order records.</p>
+                   <div class="image">
+						<img src="assets/images/pos_cart.png">
+					</div>
+					<p><strong>POS Orders</strong></p>
+				  <p>View and manage all orders generated through the Point of Sale system. This section provides access to order details, item breakdowns. It helps track sales activity, resolve disputes, generate reports, and maintain accurate records.</p>
+                   <div class="image">
+						<img src="assets/images/pos_orders.png">
+					</div>
+					<h3>5.3. Live Monitoring</h3>
+					<p><strong>Live Tracking</strong></p>
+					<p>Monitor drivers and vehicles in real time on the map. Useful for managing rides, ensuring driver accountability, and providing live support.</p>
+                     <p><strong>Zone</strong></p>
+					 <p>Service zones allow you to define the exact areas where your platform operates, such as specific cities, regions, or neighborhoods. Within each zone, Additionally, zone-based policies give you flexibility to apply different operational rules for each area, ensuring a more accurate, efficient, and localized service experience.</p>
+                    <div class="image">
+						<img src="assets/images/image035.png">
+					</div>
+					<div class="image">
+						<img src="assets/images/image037.png">
+					</div>
+					<h3>5.4. Access Management</h3>
+					<p><strong>Access Control</strong></p>
+					<p>Create and manage admin permission groups (e.g., Super Admin, Editor, Dispatcher). Control what each admin role can view or edit within the system.</p>
+                    <div class="image">
+						<img src="assets/images/image039.png">
+					</div>
+					<h3>5.5. Customer & Vendor Management</h3>
+					<p><strong>Customers / Users</strong></p>
+					<p>The Customers page allows administrators to view and manage all customer accounts registered through the mobile application. Each profile displays essential details such as personal information, contact data, and account status. Admins can review a customer’s complete ride history, including completed, canceled, and ongoing bookings, to monitor activity and resolve issues quickly. Ensuring better coordination and customer support. This page also provides the ability to edit or deactivate accounts, helping maintain a secure and well-managed user base.</p>
+                    <div class="image">
+						<img src="assets/images/image041.png">
+					</div>
+					<p><strong>Owners / Vendors</strong></p>
+					<p>This section enables administrators to manage all restaurant owners or vendors on the platform. You can view, add, edit, or remove vendor profiles and verify their business details such as name, contact information, address, and commission setup. The module includes submenus like Approved and Pending, allowing admins to easily review new vendor requests and approve or reject them based on verification. Approved vendors are fully active on the platform, while pending ones await admin confirmation. This structure ensures smooth onboarding and efficient vendor management.</p>
+                    <div class="image">
+						<img src="assets/images/image043.png">
+					</div>
+					<h3>5.6. Restaurant & Driver Management</h3>
+					<p><strong>Restaurant</strong></p>
+					<p>This section allows administrators to manage the food menus associated with each vendor. It displays all menu items added by vendors, including details such as item name, category, price, description, and availability status. Admins can add, edit, or remove items and ensure that each menu complies with platform standards. The menu list is organized by vendor, making it easy to manage specific restaurants individually. This helps maintain accurate and up-to-date menu information across all vendors.</p>
+                     <div class="image">
+						<img src="assets/images/image045.png">
+					</div>
+					<p><strong>Drivers</strong></p>
+					<p>This section allows administrators to manage all delivery drivers associated with the platform. It includes options to view, add, edit, or remove driver profiles and verify essential details such as contact information, vehicle type, and license documents. Admins can monitor driver availability, track their activity, and manage their approval status. The module may also include submenus like Approved and Pending for easy driver verification and onboarding. This ensures a reliable and efficient delivery network for all orders.</p>
+                     <div class="image">
+						<img src="assets/images/image047.png">
+					</div>
+					<p><strong>Documents</strong></p>
+					<p>The Driver Documents page allows administrators to <strong>define and manage the documents required for verification</strong> of individual drivers and fleet owners. Admins can add new document types, such as Aadhaar Card, PAN Card, Driver License, or other ID proofs, and specify which documents must be uploaded during verification. This ensures that all necessary documentation is collected to maintain compliance, authenticity, and safety on the platform.</p>
+                     <div class="image">
+						<img src="assets/images/image049.png">
+					</div>
+					<h3>5.7. Report & Analytics</h3>
+					<p><strong>Reports</strong></p>
+					<p>The Reporting and Analytics section in the admin panel provides comprehensive insights into platform activity, allowing administrators to monitor performance, make data-driven decisions, and identify trends. Reports can be customized using various filters and options to generate precise and actionable information. Key options include:</p>
+                    <p><strong>Restaurant: </strong>Filter reports by the restaurant.</p>
+					<p><strong>Driver: </strong> Filter reports by the driver.</p>
+					<p><strong>Date Options: </strong>Quickly generate reports based on preset time frames like Today, This Week, This Month, or This Year.</p>
+					<p><strong>File Format: </strong>Export reports in multiple formats such as XLS, CSV, or PDF for offline analysis, record-keeping, or sharing with stakeholders.</p>
+                    <p><strong>Sales Reports</strong></p>
+					<p>This section provides a detailed overview of the platform’s sales performance and transaction history. Administrators can track total orders, revenue, commissions, and payment summaries over specific date ranges. Reports can be filtered by vendor, customer, or delivery type for deeper insights. It helps analyze business trends, monitor growth, and identify top-performing vendors or menu items. The data can also be exported for accounting or financial analysis, ensuring complete transparency and accurate record-keeping.</p>
+					<div class="image">
+						<img src="assets/images/image051.png">
+					</div>
+					<p><strong>Tax Reports</strong></p>
+					<p>This section provides a comprehensive overview of all taxes collected across the platform. Administrators can track taxes on orders, products, delivery fees, packing charges, platform fees, admin commissions, and vendor subscriptions over specific date ranges. Reports can be filtered by tax type for more detailed insights. It helps analyze tax liabilities, monitor compliance, and ensure accurate calculation of taxes owed for admin income. The data can also be exported for accounting or regulatory reporting, providing complete transparency and precise record-keeping.</p>
+					<div class="image">
+						<img src="assets/images/tax_report.png">
+					</div>
+					<h3>5.8. Menu & Food Management</h3>
+					<p><strong>Categories</strong></p>
+					<p>This section allows administrators to manage all food categories displayed on the platform. Admins can create, edit, or delete categories and assign them to specific vendors or menu items. Each category can include details such as name, image, and description to help organize the menu structure. Proper category management ensures a smooth browsing experience for users and helps vendors list their items under the right sections. It maintains consistency and easy navigation across all restaurant menus.</p>
+					<div class="image">
+						<img src="assets/images/image053.png">
+					</div>
+					<p><strong>Foods</strong></p>
+					<p>This section enables administrators to manage all food items added by vendors across the platform. Admins can view, add, edit, or delete food items and verify details such as name, category, price, description, and availability. Each item can be linked to a specific vendor and category for better organization. The section ensures that all listed foods meet quality and platform standards. It helps maintain accurate, updated, and well-structured menus for users to browse and order from.</p>
+					<div class="image">
+						<img src="assets/images/image055.png">
+					</div>
+					<p><strong>Attributes</strong></p>
+					<p>This section allows administrators to manage both <strong>Food Attributes</strong> and <strong>Review Attributes</strong> used across the platform. <strong>Food Attributes</strong> define item variations such as size, flavor, spice level, or add-ons that enhance customization for customers. <strong>Review Attributes</strong> help categorize feedback criteria like taste, packaging, delivery, or service quality for more detailed user reviews. Admins can add, edit, or delete these attributes and assign them to specific food items or categories. This ensures better menu flexibility and more structured, insightful customer feedback.</p>
+                    <div class="image">
+						<img src="assets/images/image057.png">
+					</div>
+					<p><strong>Bulk Import Foods</strong></p>
+					<p>This section allows administrators to upload multiple food items at once using a CSV file, streamlining the process of adding products to the platform. Restaurants can quickly import their menu items, including details like name, price, category, and attributes, without manually creating each entry. Admins can manage the import process, ensure data accuracy, handle errors, and make it easier for restaurants to keep their stores updated efficiently.</p>
+                    <div class="image">
+						<img src="assets/images/bulk_import_food.png">
+					</div>
+                    <h3>5.9. Business Setup</h3>
+					<p><strong>Subscription Plan</strong></p>
+					<p>This section allows administrators to manage subscription plans specifically designed for vendors. Admins can create, edit, or delete plans and define details such as plan name, duration, price, and included features. Each plan may offer different benefits, such as the number of items a vendor can list, priority in search results, or reduced commission rates. This helps create a structured and scalable business model while giving vendors flexible options to choose from based on their needs.</p>
+                     <div class="image">
+						<img src="assets/images/image059.png">
+					</div>
+					<h3>5.10. Order & Promotions Management</h3>
+					<p><strong>Orders</strong></p>
+					<p>This section allows administrators to view and manage all customer orders placed through the platform. It provides detailed information such as order ID, customer details, vendor name, driver assignment, payment status, and delivery progress. Admins can track order statuses like pending, accepted, preparing, on the way, and completed. The section also includes options to update or cancel orders if necessary. This centralized order management ensures smooth coordination between vendors, drivers, and customers for timely and accurate deliveries.</p>
+					<div class="image">
+						<img src="assets/images/image061.png">
+					</div>
+					<p><strong>Deliveryman</strong></p>
+					<p>This section is dedicated to managing delivery personnel assigned directly by individual restaurants using the self-delivery feature. Admins can view, add, edit, or remove deliverymen linked to specific vendors. Each deliveryman profile includes details like name, contact information, and delivery status. This feature allows restaurants to handle their own deliveries instead of relying on platform-wide drivers. It ensures flexibility for vendors who prefer managing their own delivery operations while still maintaining visibility and control through the admin panel.</p>
+					<div class="image">
+						<img src="assets/images/image063.png">
+					</div>
+                    <p><strong>Giftcards</strong></p>
+					<p>This section allows administrators to manage digital gift cards available on the platform. Admins can create, edit, or delete gift cards and set details such as card value, validity period, and usage limits. Customers can purchase these cards and use them as a payment method or share them with others. The system tracks each gift card’s balance and redemption history for transparency. This feature helps boost customer engagement, encourage repeat purchases, and provide users with a convenient gifting option.</p>
+					<div class="image">
+						<img src="assets/images/image065.png">
+					</div>
+					<p><strong>Coupons</strong></p>
+					<p>This section enables administrators to create and manage discount coupons that customers can apply during checkout. Admins can define coupon codes, discount types (percentage or fixed amount), validity dates, usage limits, and applicable vendors or categories. Coupons can be used to promote sales, attract new customers, or reward loyal users. The system automatically validates coupon eligibility during order placement. This feature helps improve customer retention and boost overall sales through targeted promotional offers.</p>
+					<div class="image">
+						<img src="assets/images/image067.png">
+					</div>
+					<p><strong>Cashback</strong></p>
+					<p>This section allows administrators to manage cashback offers and rewards for customers based on their orders or specific promotions. Admins can set cashback percentage or fixed amounts, define eligibility criteria, and configure minimum order values or vendor-specific campaigns. Once an order qualifies, the cashback amount is automatically credited to the customer’s wallet. This feature encourages repeat purchases, enhances user satisfaction, and helps drive customer loyalty through rewarding incentives.</p>
+					<div class="image">
+						<img src="assets/images/image069.png">
+					</div>
+					<p><strong>Advertisements</strong></p>
+					<p>This section allows administrators to manage promotional advertisements displayed across the platform. Admins can create, edit, or remove ads and define details such as title, banner image, duration, and display position (e.g., homepage). Advertisements can be linked to specific vendors, offers, or products to drive visibility and engagement. This feature helps generate additional revenue and provides vendors with opportunities to promote their businesses effectively.</p>
+					<div class="image">
+						<img src="assets/images/image071.png">
+					</div>
+					<p><strong>Documents</strong></p>
+					<p>This section allows administrators to manage and verify the documents required from vendors for account approval. Admins can define mandatory document types such as business licenses, ID proofs, tax certificates, or food safety permits. Vendors must upload these documents during registration or verification. Admins can review, approve, or reject submissions to ensure compliance with platform standards. This process helps maintain authenticity, trust, and regulatory compliance among all registered vendors.</p>
+					<div class="image">
+						<img src="assets/images/image073.png">
+					</div>
+					<h3>5.11. Notifications Management</h3>
+					<p>This section allows administrators to manage and send notifications to users, vendors, or drivers across the platform. Admins can create, edit, or schedule notifications for important updates, promotions, or system alerts. Notifications can be sent via push, email, or in-app messages, ensuring timely communication. The module also allows filtering by user type or region for targeted delivery. This feature helps keep all participants informed and engaged with the latest announcements and offers.</p>
+					<div class="image">
+						<img src="assets/images/image075.png">
+					</div>
+					<h3>5.12. Help & Support </h3>
+					<p>This section provides a centralized space for managing user inquiries, complaints, and support requests. Admins can view, respond to, and resolve tickets submitted by customers, vendors, or drivers. It may include categories such as general queries, order issues, payments, or technical assistance. The system helps track the status of each request to ensure timely resolutions. This feature enhances user satisfaction by maintaining effective communication and reliable customer support across the platform.</p>
+					<div class="image">
+						<img src="assets/images/image077.png">
+					</div>
+					<h3>5.13. Disbursements</h3>
+					<p>This section allows administrators to manage and track payment disbursements made to vendors and drivers. Admins can view payout details such as total earnings, commission deductions, payment status, and transaction history. The system supports both manual and automated payouts, ensuring accurate and timely settlements. Separate records for vendors and drivers help maintain clear financial tracking. This feature ensures transparency, simplifies financial management, and builds trust among platform partners.</p>
+					<div class="image">
+						<img src="assets/images/image079.png">
+					</div>
+					<h3>5.14. Design and Content Management</h3>
+					<p><strong>Banner Items</strong></p>
+					<p>This section allows administrators to manage promotional banners displayed across the platform, such as on the homepage or category pages. Admins can create, edit, or delete banner items and define details like title, image, link type (vendor, food item, or custom URL), and display order. Banners help highlight featured restaurants, special offers, or seasonal promotions. This feature enhances the platform’s visual appeal and drives user engagement by directing customers toward key deals and listings.</p>
+					<div class="image">
+						<img src="assets/images/image081.png">
+					</div>
+					<p><strong>CMS Pages</strong></p>
+					<p>This section allows administrators to create and manage static content pages across the platform, such as About Us, Privacy Policy, Terms & Conditions, or FAQs. Admins can easily add, edit, or delete pages using a built-in editor and control where each page appears on the website or app. The system ensures that important informational content remains up-to-date and consistent. This feature helps maintain transparency, improve user trust, and provide essential details for customers, vendors, and drivers.</p>
+					<div class="image">
+						<img src="assets/images/image083.png">
+					</div>
+					<p><strong>Onboarding Screens</strong></p>
+					<p>This section allows administrators to manage the introductory screens displayed to users when they first open the app. Admins can create, edit, or delete onboarding slides and define content such as titles, descriptions, and images. These screens help introduce key features, explain app functionality, and guide new users through the platform. The section ensures a smooth and engaging first-time experience, helping users understand the app’s value and navigation before they start using it.</p>
+					<div class="image">
+						<img src="assets/images/image085.png">
+					</div>
+					<p><strong>Email Templates</strong></p>
+					<p>This section allows administrators to manage predefined email templates used for automated communication across the platform. Admins can create, edit, or customize templates for various events such as user registration, order updates, password resets, vendor approvals, or promotional offers. Each template can include dynamic variables to personalize the content. This feature ensures consistent, professional, and efficient communication with users, vendors, and drivers, enhancing engagement and maintaining a unified brand tone.</p>
+					<div class="image">
+						<img src="assets/images/image087.png">
+					</div>
+					<h3>5.15 Settings</h3>
+					<p><strong>Global Settings</strong></p>
+					<p>The Global Settings page allows administrators to configure all core settings for the app and overall platform operations. These settings ensure the platform runs smoothly, maintains consistent branding, and meets operational requirements.</p>
+					<p>Admins can define the basic platform appearance and identity:</p>
+					<ul>
+						<li><strong>Title & Footer: </strong> Customize the platform’s name and footer text.</li>
+						<li><strong>App Color, Admin Panel Colors: </strong> Set color schemes for both mobile app and admin panel for consistent branding.</li>
+						<li><strong>Radius: </strong> Configure service coverage radius for rides.</li>
+						<li><strong>Logo: </strong> Upload platform or company logo for display across app and admin panel.</li>
+						<li><strong>etc.</strong></li>
+					</ul>
+					<p><strong>Currencies Settings</strong></p>
+					<p>This section allows administrators to manage the currency configuration used across the platform. Admins can add, edit, or delete currencies and define details such as currency code, symbol, exchange rate, and default status. The system ensures that all prices and transactions are displayed in the correct currency format. This feature is especially useful for platforms</p>
+					<p>operating in multiple regions, ensuring accurate and consistent financial representation throughout the system.</p>
+                    <div class="image">
+						<img src="assets/images/image089.png">
+					</div>
+					<p><strong>Payment Method</strong></p>
+					<p>The Payment Methods page allows administrators to configure and manage the payment options available on the platform. Admins can enable or disable various gateways, including <strong>Cash, Stripe, PayPal, Razorpay, and Wallet</strong> payments, ensuring flexibility for both customers and drivers. This page ensures secure and seamless transactions, helps accommodate user preferences, and provides control over which payment methods are active for rides. Proper configuration also enables smooth reconciliation of payments and supports accurate financial reporting.</p>
+                    <div class="image">
+						<img src="assets/images/image091.png">
+					</div>
+					<p><strong>Business Model Settings</strong></p>
+					<p>The Business Model Settings page allows administrators to define how the platform generates revenue from drivers and fleet owners. Admins can choose between different earning models:</p>
+					<ul>
+						<li><strong>Commission Model: </strong> The platform earns a percentage of each completed ride transaction.</li>
+						<li><strong>Subscription Model: </strong> Drivers or fleet owners pay a recurring subscription fee to access the platform’s services.</li>
+						<li><strong>Hybrid Model: </strong> Combines both commission and subscription-based earnings, allowing flexible revenue strategies.</li>
+					</ul>
+					<p>This page ensures that the platform’s revenue model aligns with business objectives and provides flexibility to adapt to market demands or strategic changes. Administrators can adjust settings easily to implement the chosen model across all services.</p>
+					<div class="image">
+						<img src="assets/images/image093.png">
+					</div>
+					<p><strong>Radius Configurations</strong></p>
+					<p>This section allows administrators to define the delivery and service radius settings for vendors and drivers. Admins can set the maximum distance within which orders can be accepted or deliveries can be made. This helps control service coverage areas and ensures efficient delivery operations. The configuration can also be adjusted based on vendor location or city requirements. This feature optimizes order management, reduces delivery delays, and maintains a smooth user experience by limiting service to feasible distances.</p>
+					<div class="image">
+						<img src="assets/images/image095.png">
+					</div>
+					<p><strong>Dine-In Feature Settings</strong></p>
+					<p>This section allows administrators to configure and manage the dine-in option for restaurants that offer on-premise dining. Admins can enable or disable the dine-in feature for specific vendors, set table booking preferences, and define time slots or seating limits. It may also include settings for QR-based menu access or in-restaurant order management. This feature provides flexibility for restaurants to manage both online and offline dining experiences efficiently, ensuring better control and customer convenience.</p>
+					<div class="image">
+						<img src="assets/images/image097.png">
+					</div>
+					<p><strong>Schedule Order Notification</strong></p>
+					<p>Schedule Notification Settings allow administrators to configure automated notifications for upcoming rides. They can set the timing of alerts to be sent to users and drivers, such as 1 day, several hours, or minutes before the ride. This ensures timely reminders, reduces missed bookings, and enhances overall communication and service reliability.</p>
+					<div class="image">
+						<img src="assets/images/image099.png">
+					</div>
+					<p><strong>Tax Settings</strong></p>
+					<p>The Tax Settings page allows administrators to configure taxes applicable across all services. Admins can define tax types such as GST, VAT, or other local taxes and specify rates for each service category. This page ensures that all fare calculations include accurate tax amounts, maintains compliance with local tax regulations, and provides transparency for customers and drivers. Proper tax configuration also helps in generating accurate financial reports and simplifies accounting and regulatory reporting. Now supports scope options: Product Level, Order Level, Tax on Delivery Fee, Tax on Packing Charge, and Tax on Platform Fee, along with country-wise tax.</p>
+					<p>Note: Admin Commission Tax and Vendor Subscription Tax is used only for admin tax reports to calculate taxes on income.</p>
+					<div class="image">
+						<img src="assets/images/tax_list.png">
+					</div>
+					<p><strong>Admins can also select which tax scope applies for users, allowing flexibility to apply taxes at either the product level or order level. Also Platform Fee and Packing Charge is enabled, the configured tax will also apply to these components. This setting located under Settings > Global Settings</strong></p>
+					<div class="image">
+						<img src="assets/images/setting_1.png">
+					</div>
+					<div class="image">
+						<img src="assets/images/setting_2.png">
+					</div>
+					<p><strong>Delivery Charge</strong></p>
+					<p>This section allows administrators to configure how delivery charges are calculated across the platform. Admins can set fixed delivery fees, distance-based rates, or vendor-specific charges depending on business needs. Additional options may include minimum order value for free delivery. These settings help maintain fairness and flexibility in pricing for both customers and vendors. This feature ensures transparent delivery cost management while optimizing logistics and profitability.</p>
+					<div class="image">
+						<img src="assets/images/image103.png">
+					</div>
+					<p><strong>AI Settings</strong></p>
+					<p>This section allows administrators to manage AI-powered features integrated into the platform using OpenAI. It enables the automatic generation of complete product details — including descriptions, keywords, and specifications — based on the product title and an uploaded image. Admins can configure the API key, control AI usage limits, and adjust feature availability. This feature streamlines the product creation process, saving time for vendors while ensuring high-quality and consistent product data across the platform.</p>
+					<div class="image">
+						<img src="assets/images/image105.png">
+					</div>
+					<p><strong>Document Verification</strong></p>
+					<p>This section allows administrators to enable or disable the document verification requirement for vendors and drivers. When enabled, vendors and drivers must upload mandatory documents such as ID proof, licenses, or certifications before their accounts can be approved. Admins can configure verification rules separately for each user type and review uploaded files from the admin panel. This feature ensures platform authenticity and compliance while offering flexibility to simplify onboarding when verification is not required.</p>
+					<div class="image">
+						<img src="assets/images/image107.png">
+					</div>
+					<p><strong>Languages</strong></p>
+					<p>The Languages page allows administrators to manage the languages available in the admin panel. Admins can add new languages, edit existing translations, and update labels or messages to ensure the interface is accessible to a diverse team. This page helps maintain consistency across the admin panel, supports multi-lingual operations, and ensures that administrators can efficiently manage the platform in their preferred language.</p>
+					<div class="image">
+						<img src="assets/images/image109.png">
+					</div>
+					<p><strong>Special Offer</strong></p>
+					<p>This section allows administrators to manage promotional offers and limited-time deals available to customers. To manage special offers and define details such as discount percentage, validity period, and applicable vendors or menu items. This feature helps boost sales, promote specific restaurants or products, and enhance customer engagement through exclusive discounts and time-sensitive promotions.</p>
+					<div class="image">
+						<img src="assets/images/image111.png">
+					</div>
+					<p><strong>Cashback Offer Setting</strong></p>
+					<p>This section allows administrators to configure cashback offers and promotional reward <strong>settings for customers. Admins can define cashback type (percentage or fixed amount),</strong> minimum order value, maximum cashback limit, and eligible vendors or categories. The system automatically credits the cashback to the customer’s wallet after a successful order. This feature helps increase user retention, encourage repeat purchases, and drive more engagement by rewarding customers with attractive cashback incentives.</p>
+                    <div class="image">
+						<img src="assets/images/image113.png">
+					</div>
+					<p><strong>Terms & Conditions</strong></p>
+					<p>The Terms & Conditions page allows administrators to create, update, and maintain the legal agreements displayed to users within the app. Admins can edit content to reflect company policies, service rules, and regulatory requirements, ensuring that users are informed about their rights and obligations. This page helps maintain legal compliance, provides transparency, and protects both the platform and its users by clearly communicating the terms of service.</p>
+					<div class="image">
+						<img src="assets/images/image115.png">
+					</div>
+					<p><strong>Privacy Policy</strong></p>
+					<p>The Privacy Policy page allows administrators to create, update, and maintain the privacy policy content displayed to users within the app. Admins can ensure the policy complies with regulations such as GDPR and local data protection laws, clearly explaining how user data is collected, stored, and used. This page helps build trust with users, maintain legal compliance, and provide transparency regarding data privacy and security practices.</p>
+					<div class="image">
+						<img src="assets/images/image117.png">
+					</div>
+					<p><strong>Landing Page Template</strong></p>
+					<p>The Landing Page Template page allows administrators to manage and customize the public-facing landing page of the web panel. Admins can update banners, text content, images, and branding elements to reflect current promotions, company identity, or seasonal campaigns. This page provides control over the look and feel of the landing page, ensuring it is visually appealing, informative, and aligned with marketing objectives. It helps attract new users, communicate key messages effectively, and maintain a professional online presence.</p>
+					<div class="image">
+						<img src="assets/images/image119.png">
+					</div>
+					<p><strong>Footer Template</strong></p>
+					<p>Footer Template allows administrators to customize the bottom section of the web application. This includes configuring links, contact information, social media icons, copyright text, and other elements visible to users. It ensures a consistent, branded interface and provides easy access to important information and resources across the website.</p>
+
+				</section>
+
+				<section id="firestore_database_collection">
+				 <div class="page-header">
+					<h2>6. Firestore Database Collection Import / Export</h2>
+					<hr class="notop">
+				  </div>
+				  <p>To perform Firebase Collection Import Export, follow these straightforward steps:</p>
+				  <p><strong>6.1.</strong> To set up NPM on your computer, download Node.js from the following link: <a href="https://nodejs.org/en/download/">https://nodejs.org/en/download/</a> Node.js Download Page.</p>
+                  <p><strong>6.2.</strong> Unzip the source code file named "Firebase Import Export Collections.zip"</p>
+				  <p><strong>6.3.</strong> If you haven't already created a Firebase project, set it up now.</p>
+                   <p><strong>6.4.</strong> Configure the credentials.json file, which you can obtain from your Firebase Project settings. Then navigate to the Service account, then select Node.js. Generate a new private key and wait until the key is created. It will automatically download and replace the current credentials.json file.</p>
+				    <p><strong>6.5.</strong> Navigate to the extracted Firebase Import Export Collections zip file path and then press and hold the Ctrl+Shift buttons. While holding them, right-click the mouse button, and select "Open PowerShell window here" from the context menu. This will open a PowerShell window where you can run the import/export command.</p>
+					 <p><strong>6.6.</strong> Execute the following commands to perform import/export operations for collections:</p>
+                    <div class="image">
+						<img src="assets/images/img1.png">
+					</div>
+					<p>To export all collections, execute the following command:</p>
+					<div class="image">
+						<img src="assets/images/img1.png">
+					</div>
+					<p>Once the export command is executed, the collections.json file will be downloaded.</p>
+                    <code>Please Note: Prior to executing the above command, ensure that you have correctly updated your Firebase credentials in the credentials.json file.</code>
+					<h4>See Video:</h4>
+					<div class="video-box">
+					  <a href="https://www.youtube.com/watch?v=HgRgWNJiFhw&feature=youtu.be" target="_blank">	
+					 	<img src="assets/images/video-9.png">
+					 	<span class="video-icon">
+					 		<img src="assets/images/video-icon.png">
+					 	</span>
+					  </a>
+					</div>
+				</section>
+
+				<section id="deploye_firebase_cloud_function">
+				 <div class="page-header">
+					<h2>7. Deploy Firebase Cloud Functions</h2>
+					<hr class="notop">
+				  </div>
+				  <h3>7. Demo User Authentication Import</h3>
+                  <p>All the necessary Firebase Functions have been initially coded by us, you just need to deploy these functions to your own Firebase account. This means that you need to upload the source code inside the Firebase Functions folder to your account. If a </p>
+				  <p>Firebase account has been created, find a Firebase project, and 2 apps (iOS and Android)</p>
+				  <h3>7.1. Setting up Node.js and the Firebase CLI </h3>
+				  <p>For comprehensive guidance, refer to the official Firebase documentation on getting started: "Write, test, and deploy your first functions" in Cloud Functions for Firebase.</p>
+                  <p>You'll need Node.js and the Firebase CLI to write functions and deploy them to Cloud Functions.</p>
+				  <p>To set up NPM on your computer, download Node.js from the following link: Node.js download. Once Node.js is installed, proceed to install the Firebase CLI.</p>
+				  <p>Use the following command to install the CLI via npm:</p>
+				  <pre>npm <span class="html keyword">install</span> npm install -g firebase-tools</pre>
+                   <p>If you've already set up the Firebase tools, you can simply run the following command:</p>
+				   <pre>npm <span class="html keyword">install</span></pre>
+				   <p>These steps will ensure you're ready to start writing and deploying functions with Firebase. If you encounter any issues, consult the Firebase documentation for troubleshooting assistance.</p>
+				   <h3>7.2. Initialize your project </h3>
+				   <p>To initialize the project, authenticate the Firebase tool by running the following command. You'll be prompted to log in to your account via your web browser:</p>
+                   <pre>firebase login </pre>
+				   <h3>7.3. Implementing Cloud Functions </h3>
+                    <p>Since we're providing the complete source code for your Firebase Cloud Functions:</p>
+                    <p>Extract the zip file <span class="light">Order Tracking Firebase Function.zip.</span></p>
+                    <p>Fill in the necessary credentials in the following files located within the zip:</p>
+					<p>1. <span class="light">.firebaserc</span> (Add your Firestore Project ID)</p>
+					<p>2. <span class="light">index.js </span> (Add your Firestore database URL)</p>
+					<p>3. <span class="light">serviceAccountKey.json </span> (Add your Firebase service account credentials)</p>
+					<p>With these steps, you've successfully set up the required credentials.</p>
+					<h3>7.4. Deploy Firebase Functions </h3>
+					<p>Simply run the following command in the <span class="light"> Firebase Cloud Functions > functions</span> directory.</p>
+                    <pre>firebase deploy --only functions </pre>
+					<p>Now you can go to your Firebase Console and check, as the functions have been deployed. It is possible to see the logs for each function, understand the output, and know when it gets called.</p>
+					<h4>7.5 Firebase Scheduled Scripts (Laravel Admin Panel)</h4>
+					Some Firebase scheduled tasks have been moved to the Laravel Admin Panel source code. These scripts are located in the following directory:
+					<pre>root > storage > app > firebase</pre>
+					These scripts handle automated operations such as scheduled services, ride bookings, order cancellations, and notifications.
+					Available Scripts
+					<ol>
+						<li>autoCancelOrder.js - Handles automatic cancellation of orders.</li>
+						<li>scheduleNotification.js - Handles scheduled order notifications.</li>
+					</ol>
+					<h5>Important Notes</h5>
+					<ol>
+						<li>These scripts must be executed using Cron Jobs on the server.</li>
+						<li>They interact directly with Firebase Firestore.</li>
+						<li>Admin panel settings control timing values such as: Auto cancellation duration, Scheduled orders notification timing</li>
+					</ol>
+					<h4>See Video:</h4>
+					<div class="video-box">
+					  <a href="https://www.youtube.com/watch?v=8KcnQXzrLPc&feature=youtu.be" target="_blank">	
+					 	<img src="assets/images/video-9.png">
+					 	<span class="video-icon">
+					 		<img src="assets/images/video-icon.png">
+					 	</span>
+					  </a>
+					</div>
+				</section>
+
+				
+
+				<section id="firestore_database_indexing">
+				 <div class="page-header">
+					<h2>8. Firestore Database Indexing</h2>
+					<hr class="notop">
+				  </div>
+<p><strong>To perform Firebase indexing, follow these straightforward steps:</strong></p>
+<p><strong>8.1 </strong>: To set up NPM on your computer, download Node.js from the following link:<a href="https://nodejs.org/en/download/" target="_blank" rel="noopener">https://nodejs.org/en/download/</a></p>
+<p><strong>8.2 </strong>: Unzip the source code file named “Firebase Indexing.zip” here.</p>
+<p><strong>8.3 </strong>: Navigate to the extracted directory of “Firebase Indexing” zip file. Press and hold the ctrl+shift buttons, then right-click the mouse button. From the context menu, select “Open PowerShell window here” to launch Windows PowerShell and execute import/export commands.</p>
+<p><strong>8.4 </strong>: Execute the command <code>firebase login</code> to log in to Firebase, if you haven’t already done so.</p>
+<p><strong>8.5 </strong>: Execute the command <code>firebase init</code></p>
+<p><strong>8.6 </strong>: Proceed with Y and press the enter button.</p>
+<p><strong>8.7 </strong>: Choose the <code>Option &gt; Firestore</code>: Configure security rules and index files for Firestore.</p>
+<div class="warning-box info-box">
+<h5>Important Notes:</h5>
+<p>Please Note: Choose the arrow down key to navigate and select options, and press the space button to confirm your selection.</p>
+</div>
+<p><strong>8.8 </strong>: Choose the Option &gt; Use an existing project</p>
+<p><strong>8.9 </strong>: Choose your project</p>
+<p><strong>8.10 </strong>: Press Enter &gt; ? What file should be used for Firestore Rules? firestore.rules</p>
+<p><strong>8.11 </strong>: Press Enter &gt; ? What file should be used for Firestore indexes? (firestore.indexes.json)</p>
+<p><strong>8.12</strong> : Now, the <code>firestore.indexes.json</code> file will be downloaded. Open this file and copy all the code from <code>firestore_indexes.json</code> file, then paste it into<br>
+<code>firestore.indexes.json </code> file.</p>
+<p><strong>8.13</strong> : Now execute the command <code>firebase deploy --only firestore:indexes</code> to import indexing in firestore.</p>
+					<h4>See Video:</h4>
+					<div class="video-box">
+					  <a href="https://www.youtube.com/watch?v=DeWVR5sNaFg&feature=youtu.be" target="_blank">	
+					 	<img src="assets/images/video-10.png">
+					 	<span class="video-icon">
+					 		<img src="assets/images/video-icon.png">
+					 	</span>
+					  </a>
+					</div>
+				</section>
+				<section id="restaurant_panel_setup">
+				 <div class="page-header">
+					<h2>9. Restaurant Panel Setup</h2>
+					<hr class="notop">
+				  </div>
+				  <h3>9.1 Connect to FTP and Setup</h3>
+<p>Follow these instructions to connect to your server using FTP and complete the application setup:</p>
+<p><strong>9.1.1 : Connect to the server using FTP.</strong> Use an FTP client like FileZilla to connect to your server. Enter the server's IP address, username, and password. Use port 21 for FTP or port 22 for SFTP.</p>
+<p><strong>9.1.2. Transfer the ZIP file: </strong> Upload your restaurant panel’s ZIP file to the server’s local path (e.g., /var/www/html).</p>
+<p><strong>9.1.3. Unzip the file: </strong> Navigate to the file's location on the server and run the following command to extract the ZIP file: "sudo unzip your-application.zip" or you can do it from cpanel directly.</p>
+<p><strong>9.1.4. Update the .env file with your configuration: </strong> Modify the database and application settings which are mentioned in the .env file. Below is an example configuration:</p>
+                    <div class="image">
+						<img src="assets/images/image123.jpg">
+					</div>
+					<p>Note: Add Your Google Client ID for Google Login Functionality To enable Google login, you need to provide your <strong>Google Client ID</strong>.</p>
+					<p><strong>Steps to find your Google Client ID:</strong></p>
+					<ul>
+						<li>1. Go to your Firebase Project in the Firebase Console.</li>
+						<li>2. Navigate to Authentication > Sign-in Method.</li>
+						<li>3. Click on Google under the list of providers.</li>
+						<li>4. Scroll down to Web SDK configuration.</li>
+						<li>5. Copy the Web Client ID.</li>
+						<li>6. Paste this Client ID in the env file of the restaurant panel.</li>
+					</ul>
+					<div class="image">
+						<img src="assets/images/google_clinet_id.png">
+					</div>
+					<p><strong>Steps to Check/Add Authorized Domains for OAuth 2.0 Client ID</strong></p>
+					<ul>
+						<li>1. Go to Google Cloud Console.</li>
+						<li>2. Navigate to APIs & Services > Credentials.</li>
+						<li>3. Open your OAuth 2.0 Client ID (Web application type).</li>
+						<li>4. Ensure the following are added:</li>
+						<ul>
+							<li><strong>Authorized JavaScript Origins  e.g.</strong></li>
+							<ul>
+								<li>https://yourwebpanel.com</li>
+								<li>https://yourrestaurantpanel.com</li>
+							</ul>
+							<li><strong>Authorized Redirect URIs  e.g.</strong></li>
+							<ul>
+								<li>https://yourwebpanel.com/__/auth/handler</li>
+								<li>https://yourrestaurantpanel.com/__/auth/handler</li>
+							</ul>
+						</ul>
+					</ul>
+					<p>Now you can access your owner panel at your desired domain For ex: <a href="https://owner.yourdomain.com/">https://owner.yourdomain.com/</a> </p>
+                   <h3>9.2 Restaurant Panel Menus Overview</h3>
+				   <p><strong>9.2.1. Dashboard</strong></p>
+				   <p>Provides an at-a-glance overview of the vendor’s business operations. Displays analytics such as total drivers, active orders, completed orders, ongoing orders, latest orders, top-performing drivers, and overall earnings summary. Helps vendors quickly monitor performance, track fleet efficiency, and make informed operational decisions.</p>
+                   <div class="image">
+						<img src="assets/images/dashboard_rest.png">
+					</div>
+					<p><strong>9.2.2. Point of Sale</strong></p>
+					<p>Manage in-person or counter sales using the Point of Sale system. This feature allows staff to quickly create orders, add products or services, apply taxes, and process payments in real time. It’s ideal for handling walk-in customers, improving checkout efficiency, and keeping all transactions synchronized with platform order records.</p>
+                    <div class="image">
+						<img src="assets/images/pos_cart_2.png">
+					</div>
+					<p><strong>9.2.3. POS Orders</strong></p>
+					<p>View and manage all orders generated through the Point of Sale system. This section provides access to order details, item breakdowns. It helps track sales activity, resolve disputes, generate reports, and maintain accurate records</p>
+                    <div class="image">
+						<img src="assets/images/pos_orders_2.png">
+					</div>
+					<p><strong>9.2.4. Document Verification</strong></p>
+					<p>Document Verification allows vendors to securely upload and submit required documentation for approval. This can include identity proof, business licenses and other necessary certificates. The system ensures that all submitted documents are verified before activating the vendor’s account, helping maintain compliance, safety, and trust on the platform.</p>
+                    <div class="image">
+						<img src="assets/images/image126.png">
+					</div>
+					<p><strong>9.2.5. Change Subscription</strong></p>
+					<p>The Change Subscription feature allows vendors to upgrade, downgrade, or switch their current subscription plan. It provides details of available plans, pricing, features, and renewal options. This helps vendors select the most suitable plan for their business needs, ensuring access to desired features and optimal platform usage.</p>
+					<div class="image">
+						<img src="assets/images/image128.png">
+					</div>
+					<p><strong>9.2.6. My Subscriptions</strong></p>
+					<p>The My Subscriptions section allows owners to view and manage their active subscription plans on the platform. It displays details such as subscription type, start and expiry dates, features included, payment history, and renewal options. This helps owners keep track of their plan benefits, ensure uninterrupted access to platform services, and manage upgrades or renewals efficiently.</p>
+					<div class="image">
+						<img src="assets/images/image130.png">
+					</div>
+					<p><strong>9.2.7. My Restaurant</strong></p>
+					<p>This section allows restaurant owners to manage all key details of their own restaurant from the vendor panel. Owners can update basic information such as name, logo, address, contact details, operating hours, and delivery settings. It also includes options to configure tax details, delivery radius, and restaurant status (open/closed). This section ensures that vendors can easily keep their restaurant information accurate and up to date, helping maintain consistency across listings and improving customer trust.</p>
+					<div class="image">
+						<img src="assets/images/image132.png">
+					</div>
+					<p><strong>9.2.8. Foods</strong></p>
+					<p>This section allows owners to manage all the food items listed under their restaurant. Vendors can add, edit, or delete menu items and define details such as name, category, price, description, image, and availability status. They can also manage add-ons or variations like size and flavor. This section helps restaurants keep their menus organized, accurate, and appealing to customers, ensuring that available dishes are always up to date for online ordering. Additionally, vendors can access and add food items imported by the admin through the Import Foods from Global Menu, allowing them to quickly populate their store with pre-created products.</p>
+					<div class="image">
+						<img src="assets/images/rest_foods.png">
+					</div>
+					<p><strong>9.2.9. Orders</strong></p>
+					<p>This section allows owners to view and manage all customer orders received by their restaurant. Vendors can track order details such as customer information, order items, total amount, payment status, and delivery type. They can update order statuses — for example, accepted, preparing, ready for pickup, or delivered — in real time. The section also supports order cancellation and delivery assignment. This feature ensures smooth order processing, efficient communication, and timely service for customers.</p>
+					<div class="image">
+						<img src="assets/images/image136.png">
+					</div>
+					<p><strong>9.2.10. Book Table / DINE IN History</strong></p>
+					<p>This section allows restaurant owners to manage all table booking and dine-in requests made by customers. Vendors can view booking details such as customer name, contact information, number of guests, date, and time slot. They can confirm, modify, or cancel reservations directly from this panel. The history view helps track past and upcoming dine-in bookings for better management. This feature ensures organized table scheduling, reduces overlaps, and enhances the overall dine-in experience for customers.</p>
+					<div class="image">
+						<img src="assets/images/image138.png">
+					</div>
+					<p><strong>9.2.11. Book Table / DINE IN History</strong></p>
+					<p>This section allows restaurant owners to manage all table booking and dine-in requests made by customers. Vendors can view booking details such as customer name, contact information, number of guests, date, and time slot. They can confirm, modify, or cancel reservations directly from this panel. The history view helps track past and upcoming dine-in bookings for better management. This feature ensures organized table scheduling, reduces overlaps, and enhances the overall dine-in experience for customers.</p>
+					<div class="image">
+						<img src="assets/images/image138.png">
+					</div>
+					<p><strong>9.2.12. Coupons</strong></p>
+					<p>This section allows restaurant owners to create and manage discount coupons for their customers. Vendors can define coupon codes, discount types (percentage or fixed), minimum order values, validity periods, and usage limits. Coupons can be applied to specific menu items or the entire restaurant. This helps attract new customers, boost repeat orders, and promote special offers or events. The system automatically validates coupons during checkout, ensuring a smooth and rewarding experience for users.</p>
+                   <div class="image">
+						<img src="assets/images/image140.png">
+					</div>
+					<p><strong>9.2.13. Advertisements</strong></p>
+					<p>This section allows restaurant owners to create and manage advertisements to promote their restaurant or specific menu items. Vendors can upload banner images, set titles, add links, and choose where the ads will appear on the platform (such as homepage or category sections). They can also define the duration and visibility of each advertisement. This feature helps restaurants increase visibility, attract more customers, and highlight special offers or new dishes effectively.</p>
+					<div class="image">
+						<img src="assets/images/image142.png">
+					</div>
+					<p><strong>9.2.14. Deliveryman</strong></p>
+					<p>This section allows restaurant owners to manage their own delivery staff when using the self-delivery option. Vendors can add, edit, or remove deliverymen and assign them to specific orders. Each deliveryman profile includes details such as name, contact information, and current status (available, busy, or inactive). Restaurant owners can track delivery performance and ensure timely order completion. This feature provides flexibility for restaurants that prefer to handle deliveries independently rather than relying on the platform’s driver network.</p>
+					<div class="image">
+						<img src="assets/images/image144.png">
+					</div>
+					<p><strong>9.2.15. Payments</strong></p>
+					<p>This section allows restaurant owners to view and manage their earnings and payout history. Vendors can track total revenue, completed payouts, pending balances, and commission deductions. The system provides detailed transaction records, including payout dates, amounts, and payment methods. Restaurant owners can also request withdrawals if manual payouts are enabled. This feature ensures full transparency of financial transactions and helps vendors monitor their income efficiently.</p>
+					<div class="image">
+						<img src="assets/images/image146.png">
+					</div>
+					<p><strong>9.2.16. Withdrawal Methods</strong></p>
+					<p>This section allows restaurant owners to set up and manage their preferred payment methods for receiving payouts. Vendors can add or edit withdrawal options such as bank transfer, PayPal, or other supported methods by providing the necessary account details. Admins may review and approve these methods for security purposes. Having multiple withdrawal options ensures flexibility and convenience for vendors, allowing them to receive their earnings quickly and securely.</p>
+					<div class="image">
+						<img src="assets/images/image148.png">
+					</div>
+					<p><strong>9.2.17. Wallet Transactions</strong></p>
+					<p>This section allows restaurant owners to view all wallet-related activities within their account. Vendors can track credit and debit transactions such as received payments, cashback, order adjustments, and withdrawals. Each transaction includes details like date, description, amount, and balance updates. This transparent record helps vendors monitor their financial flow in real time. The feature ensures accurate accounting and provides a clear overview of all wallet movements for better financial management.</p>
+					<div class="image">
+						<img src="assets/images/image150.png">
+					</div>
+				</section>
+							
+
+				<section id="website_panel">
+				 <div class="page-header">
+					<h2>10. Website Panel Setup</h2>
+					<hr class="notop">
+				  </div>
+				 <h3>10.1 Connect to FTP and Setup</h3>
+				 <p>Follow these instructions to connect to your server using FTP and complete the application setup:</p>
+<p><strong>10.1.1. Connect to the server using FTP:  </strong>Use an FTP client like FileZilla to connect to your server. Enter the server's IP address, username, and password. Use port 21 for FTP or port 22 for SFTP.</p>
+<p><strong>10.1.2. Transfer the ZIP file:  </strong>Upload your web panel’s ZIP file to the server’s local path (e.g., /var/www/html).</p>
+<p><strong>10.1.3. Unzip the file:  </strong>Navigate to the file's location on the server and run the following command to extract the ZIP file: "sudo unzip your-application.zip" or you can do it from cpanel directly.</p>
+<p><strong>10.1.4. Update the .env file with your configuration:  </strong> Modify the database and application settings which are mentioned in the .env file. Below is an example configuration:</p>
+                    <div class="image">
+						<img src="assets/images/image152.jpg">
+					</div>
+
+					<p>Note: Add Your Google Client ID for Google Login Functionality To enable Google login, you need to provide your <strong>Google Client ID</strong>.</p>
+					<p><strong>Steps to find your Google Client ID:</strong></p>
+					<ul>
+						<li>1. Go to your Firebase Project in the Firebase Console.</li>
+						<li>2. Navigate to Authentication > Sign-in Method.</li>
+						<li>3. Click on Google under the list of providers.</li>
+						<li>4. Scroll down to Web SDK configuration.</li>
+						<li>5. Copy the Web Client ID.</li>
+						<li>6. Paste this Client ID in the env file of the restaurant panel.</li>
+					</ul>
+					<div class="image">
+						<img src="assets/images/google_clinet_id.png">
+					</div>
+					<p><strong>Steps to Check/Add Authorized Domains for OAuth 2.0 Client ID</strong></p>
+					<ul>
+						<li>1. Go to Google Cloud Console.</li>
+						<li>2. Navigate to APIs & Services > Credentials.</li>
+						<li>3. Open your OAuth 2.0 Client ID (Web application type).</li>
+						<li>4. Ensure the following are added:</li>
+						<ul>
+							<li><strong>Authorized JavaScript Origins  e.g.</strong></li>
+							<ul>
+								<li>https://yourwebpanel.com</li>
+								<li>https://yourrestaurantpanel.com</li>
+							</ul>
+							<li><strong>Authorized Redirect URIs  e.g.</strong></li>
+							<ul>
+								<li>https://yourwebpanel.com/__/auth/handler</li>
+								<li>https://yourrestaurantpanel.com/__/auth/handler</li>
+							</ul>
+						</ul>
+					</ul>
+					<div class="warning-box info-box">
+						<p>Notes: Please use the same Firebase credentials for the restaurant setup too that you will also add in the <span class="light">.env</span> file for the admin panel setup.</p>
+					</div>
+					<p>Now you can access your restaurant panel at your desired domain For ex: <a href="http://restaurant.yourdomain.com/">http://restaurant.yourdomain.com/</a></p>
+				</section>	
+                
+			</section> 
+
+			
+
+		
+			
+
+			
+		</div>
+	</body>
+</html>

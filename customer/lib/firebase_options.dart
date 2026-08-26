@@ -49,12 +49,12 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'YOUR_ANDROID_API_KEY',
-    appId: 'YOUR_ANDROID_APP_ID',
-    messagingSenderId: 'YOUR_ANDROID_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_ANDROID_PROJECT_ID',
-    databaseURL: 'YOUR_ANDROID_DATABASE_URL',
-    storageBucket: 'YOUR_ANDROID_STORAGE_BUCKET',
+    apiKey: 'AIzaSyBqFb-ioIf02E4F2cWxEFsURojL4RxA2Lc',
+    appId: '1:553819449123:android:e234c1bbd0c1614b754e96',
+    messagingSenderId: '553819449123',
+    projectId: 'tiba-admin-7d6c9',
+    databaseURL: 'https://tiba-admin-7d6c9-default-rtdb.europe-west1.firebasedatabase.app',
+    storageBucket: 'tiba-admin-7d6c9.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(

@@ -1,19 +1,68 @@
 {
   "project_info": {
-    "project_number": "YOUR_PROJECT_NUMBER",
-    "firebase_url": "https://YOUR_PROJECT_ID.firebaseio.com",
-    "project_id": "YOUR_PROJECT_ID",
-    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+    "project_number": "553819449123",
+    "firebase_url": "https://tiba-admin-7d6c9-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "tiba-admin-7d6c9",
+    "storage_bucket": "tiba-admin-7d6c9.firebasestorage.app"
   },
-  "api_key": [
+  "client": [
     {
-      "current_key": "YOUR_FIREBASE_API_KEY"
+      "client_info": {
+        "mobilesdk_app_id": "1:553819449123:android:e234c1bbd0c1614b754e96",
+        "android_client_info": {
+          "package_name": "com.tiba.customer.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqFb-ioIf02E4F2cWxEFsURojL4RxA2Lc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553819449123:android:68c643cf9371d7bc754e96",
+        "android_client_info": {
+          "package_name": "com.tiba.driver.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqFb-ioIf02E4F2cWxEFsURojL4RxA2Lc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553819449123:android:a3250a6afcacfb85754e96",
+        "android_client_info": {
+          "package_name": "com.tiba.restaurant.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqFb-ioIf02E4F2cWxEFsURojL4RxA2Lc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
     }
   ],
-  "services": {
-    "appinvite_service": {
-      "other_platform_oauth_client": []
-    }
-  },
   "configuration_version": "1"
 }

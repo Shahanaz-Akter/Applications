@@ -53,7 +53,7 @@ class MapPickerPage extends StatelessWidget {
                 TileLayer(
                   urlTemplate: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
                   subdomains: const ['a', 'b', 'c'],
-                  userAgentPackageName: Platform.isAndroid ? 'com.foodies.customer.android' : 'com.foodies.customer.ios',
+                  userAgentPackageName: Platform.isAndroid ? 'com.tiba.customer.android' : 'com.tiba.customer.ios',
                 ),
                 MarkerLayer(
                   markers: controller.pickedPlace.value != null

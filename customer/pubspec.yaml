@@ -110,6 +110,8 @@ dependencies:
 dependency_overrides:
   webview_flutter: ^4.9.0
   package_info_plus: ^10.1.0
+  foloosi_plugins:
+    path: ../packages/foloosi_plugins
 
 dev_dependencies:
   flutter_test:
